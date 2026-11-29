@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "generated_at": "2026-11-27T19:19:13",
+  "generated_at": "2026-11-29T19:17:37",
   "rules": {
     "n_threshold": 3,
     "calculation": "equal_weight_average",
