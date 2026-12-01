@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T19:00:28+08:00",
-  "data_through": "2026-11-30",
+  "generated_at": "2026-12-01T19:00:28+08:00",
+  "data_through": "2026-12-01",
   "conference_stale": true,
   "conference_source_date": "2026-11-29",
   "dividend_stale": false,
-  "dividend_source_date": "2026-11-30",
-  "macro_count": 6,
+  "dividend_source_date": "2026-12-01",
+  "macro_count": 7,
   "conference_count": 25,
-  "dividend_count": 2,
+  "dividend_count": 3,
   "config_warnings": [],
   "events": [
     {
@@ -235,7 +235,7 @@
       "importance": "權",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-11-30T19:00:28+08:00"
+      "fetched_at": "2026-12-01T19:00:28+08:00"
     },
     {
       "date": "2026-12-04",
@@ -245,7 +245,7 @@
       "importance": "high",
       "level": "high",
       "source": "FRED release_id 50",
-      "fetched_at": "2026-11-30T19:00:28+08:00"
+      "fetched_at": "2026-12-01T19:00:28+08:00"
     },
     {
       "date": "2026-12-07",
@@ -267,7 +267,7 @@
       "importance": "台灣總經",
       "level": "medium_high",
       "source": "官方月度時程(config,標準日推估待校正)",
-      "fetched_at": "2026-11-30T19:00:28+08:00"
+      "fetched_at": "2026-12-01T19:00:28+08:00"
     },
     {
       "date": "2026-12-08",
@@ -277,7 +277,7 @@
       "importance": "台灣總經",
       "level": "medium_high",
       "source": "官方月度時程(config,標準日推估待校正)",
-      "fetched_at": "2026-11-30T19:00:28+08:00"
+      "fetched_at": "2026-12-01T19:00:28+08:00"
     },
     {
       "date": "2026-12-09",
@@ -335,7 +335,7 @@
       "importance": "high",
       "level": "high",
       "source": "Fed FOMC 年度日程",
-      "fetched_at": "2026-11-30T19:00:28+08:00"
+      "fetched_at": "2026-12-01T19:00:28+08:00"
     },
     {
       "date": "2026-12-10",
@@ -358,7 +358,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-11-30T19:00:28+08:00"
+      "fetched_at": "2026-12-01T19:00:28+08:00"
     },
     {
       "date": "2026-12-10",
@@ -368,7 +368,7 @@
       "importance": "high",
       "level": "high",
       "source": "FRED release_id 10",
-      "fetched_at": "2026-11-30T19:00:28+08:00"
+      "fetched_at": "2026-12-01T19:00:28+08:00"
     },
     {
       "date": "2026-12-10",
@@ -378,7 +378,28 @@
       "importance": "當月營收動能揭曉",
       "level": "medium_high",
       "source": "證交法/公司法 每月 10 日前",
-      "fetched_at": "2026-11-30T19:00:28+08:00"
+      "fetched_at": "2026-12-01T19:00:28+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "dividend",
+      "symbol": "TPEX:8299",
+      "name": "群聯",
+      "title": "群聯 除息日",
+      "importance": "除息",
+      "level": "medium",
+      "source": "TWSE/TPEx 除權除息預告表",
+      "fetched_at": "2026-12-01T19:00:28+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "macro",
+      "name": "美國 PPI",
+      "title": "美國 PPI 發布",
+      "importance": "medium",
+      "level": "medium",
+      "source": "FRED release_id 46",
+      "fetched_at": "2026-12-01T19:00:28+08:00"
     },
     {
       "date": "2026-12-22",
