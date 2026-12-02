@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T19:00:28+08:00",
-  "data_through": "2026-12-01",
+  "generated_at": "2026-12-02T19:28:17+08:00",
+  "data_through": "2026-12-02",
   "conference_stale": true,
   "conference_source_date": "2026-11-29",
-  "dividend_stale": false,
+  "dividend_stale": true,
   "dividend_source_date": "2026-12-01",
-  "macro_count": 7,
+  "macro_count": 5,
   "conference_count": 25,
   "dividend_count": 3,
   "config_warnings": [],
@@ -238,16 +238,6 @@
       "fetched_at": "2026-12-01T19:00:28+08:00"
     },
     {
-      "date": "2026-12-04",
-      "type": "macro",
-      "name": "美國就業報告(非農/失業率)",
-      "title": "美國就業報告(非農/失業率) 發布",
-      "importance": "high",
-      "level": "high",
-      "source": "FRED release_id 50",
-      "fetched_at": "2026-12-01T19:00:28+08:00"
-    },
-    {
       "date": "2026-12-07",
       "type": "conference",
       "symbol": "TWSE:2308",
@@ -267,7 +257,7 @@
       "importance": "台灣總經",
       "level": "medium_high",
       "source": "官方月度時程(config,標準日推估待校正)",
-      "fetched_at": "2026-12-01T19:00:28+08:00"
+      "fetched_at": "2026-12-02T19:28:17+08:00"
     },
     {
       "date": "2026-12-08",
@@ -277,7 +267,7 @@
       "importance": "台灣總經",
       "level": "medium_high",
       "source": "官方月度時程(config,標準日推估待校正)",
-      "fetched_at": "2026-12-01T19:00:28+08:00"
+      "fetched_at": "2026-12-02T19:28:17+08:00"
     },
     {
       "date": "2026-12-09",
@@ -335,7 +325,7 @@
       "importance": "high",
       "level": "high",
       "source": "Fed FOMC 年度日程",
-      "fetched_at": "2026-12-01T19:00:28+08:00"
+      "fetched_at": "2026-12-02T19:28:17+08:00"
     },
     {
       "date": "2026-12-10",
@@ -362,23 +352,13 @@
     },
     {
       "date": "2026-12-10",
-      "type": "macro",
-      "name": "美國 CPI",
-      "title": "美國 CPI 發布",
-      "importance": "high",
-      "level": "high",
-      "source": "FRED release_id 10",
-      "fetched_at": "2026-12-01T19:00:28+08:00"
-    },
-    {
-      "date": "2026-12-10",
       "type": "macro_tw",
       "name": "台股月營收公布截止",
       "title": "上市櫃全體月營收公布截止(每月 10 日前,遇假順延)",
       "importance": "當月營收動能揭曉",
       "level": "medium_high",
       "source": "證交法/公司法 每月 10 日前",
-      "fetched_at": "2026-12-01T19:00:28+08:00"
+      "fetched_at": "2026-12-02T19:28:17+08:00"
     },
     {
       "date": "2026-12-15",
@@ -392,14 +372,14 @@
       "fetched_at": "2026-12-01T19:00:28+08:00"
     },
     {
-      "date": "2026-12-15",
-      "type": "macro",
-      "name": "美國 PPI",
-      "title": "美國 PPI 發布",
-      "importance": "medium",
+      "date": "2026-12-16",
+      "type": "settlement",
+      "name": "台指期結算",
+      "title": "台指期(TX)月結算日",
+      "importance": "期貨/選擇權結算,留意尾盤波動",
       "level": "medium",
-      "source": "FRED release_id 46",
-      "fetched_at": "2026-12-01T19:00:28+08:00"
+      "source": "程式推算(每月第三個週三)",
+      "fetched_at": "2026-12-02T19:28:17+08:00"
     },
     {
       "date": "2026-12-22",
