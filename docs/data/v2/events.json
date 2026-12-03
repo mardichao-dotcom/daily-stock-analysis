@@ -1,134 +1,62 @@
 {
-  "generated_at": "2026-12-02T19:28:17+08:00",
-  "data_through": "2026-12-02",
-  "conference_stale": true,
-  "conference_source_date": "2026-11-29",
-  "dividend_stale": true,
-  "dividend_source_date": "2026-12-01",
-  "macro_count": 5,
-  "conference_count": 25,
+  "generated_at": "2026-12-03T19:15:18+08:00",
+  "data_through": "2026-12-03",
+  "conference_stale": false,
+  "conference_source_date": "2026-12-03",
+  "dividend_stale": false,
+  "dividend_source_date": "2026-12-03",
+  "macro_count": 9,
+  "conference_count": 34,
   "dividend_count": 3,
   "config_warnings": [],
   "events": [
     {
-      "date": "2026-11-30",
-      "type": "conference",
-      "symbol": "TPEX:3131",
-      "name": "弘塑",
-      "title": "弘塑 法說會(台北花園大酒店2樓國際廳)",
-      "importance": "弘塑受邀參加櫃買中心舉辦之「櫃買市場業績發表會」。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:50",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "conference",
-      "symbol": "TPEX:7734",
-      "name": "印能科技",
-      "title": "印能科技 法說會(台北花園大酒店2樓國際廳(臺北市中正區中)",
-      "importance": "本公司受邀參加櫃買中心舉辦之「櫃買市場業績發表會」。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "15:40",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "conference",
-      "symbol": "TWSE:2301",
-      "name": "光寶科",
-      "title": "光寶科 法說會(台北遠東香格里拉)",
-      "importance": "Fubon/Jefferies 4Q26 Tech Trip",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "10:15",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
-    },
-    {
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "type": "conference",
       "symbol": "TWSE:2327",
       "name": "國巨*",
-      "title": "國巨* 法說會(台北香格里拉遠東國際大飯店)",
-      "importance": "本公司於115/12/01受邀參加由Jefferies與富邦證券合辦之\"Q4 Tech Tour 2026\"，就公司營運",
+      "title": "國巨* 法說會(台北君悅酒店)",
+      "importance": "本公司於115/12/03受邀參加由國泰證券舉辦之\"國泰證券第四季產業論壇\"\n就公司營運及產業概況向投資機構做說明。",
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
-      "time": "15:00",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "time": "15:40",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "type": "conference",
-      "symbol": "TWSE:2382",
-      "name": "廣達",
-      "title": "廣達 法說會(晶華酒店)",
-      "importance": "本公司受邀參加2026年元大證券第四季投資論壇，就本公司目前之營運概況作回顧及展望說明。",
+      "symbol": "TWSE:2383",
+      "name": "台光電",
+      "title": "台光電 法說會(台北)",
+      "importance": "本公司受邀參加國泰證券舉辦之法人說明會，說明本公司之營運概況。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "15:30",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "conference",
+      "symbol": "TWSE:2408",
+      "name": "南亞科",
+      "title": "南亞科 法說會(新加坡富麗敦酒店)",
+      "importance": "本公司財務業務相關資訊說明",
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "09:00",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "type": "conference",
-      "symbol": "TWSE:2395",
-      "name": "研華",
-      "title": "研華 法說會(台北晶華酒店)",
-      "importance": "本公司將受邀參加元大證券辦理之2026第四季投資論壇，會中就本公司115年第三季之財務數字、經營績效等資訊做相關說明。",
+      "symbol": "TWSE:3017",
+      "name": "奇鋐",
+      "title": "奇鋐 法說會(台北君悅酒店3樓會議廳\n台北市信義區松壽)",
+      "importance": "本公司受邀參加「國泰證券Q4論壇」，說明115年第三季營運結果與未來展望。",
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
-      "time": "13:30",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
-    },
-    {
-      "date": "2026-12-02",
-      "type": "conference",
-      "symbol": "TWSE:3037",
-      "name": "欣興",
-      "title": "欣興 法說會(台北晶華酒店)",
-      "importance": "本公司受邀參加元大證券舉辦之2026元大證券第四季投資論壇，會中就本公司已公開發布之財務數字、經營績效等相關資訊作說明。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "13:30",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
-    },
-    {
-      "date": "2026-12-02",
-      "type": "conference",
-      "symbol": "TWSE:3189",
-      "name": "景碩",
-      "title": "景碩 法說會(台北市晶華酒店)",
-      "importance": "向法人說明產業狀況與本公司經營績效",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "13:30",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
-    },
-    {
-      "date": "2026-12-02",
-      "type": "conference",
-      "symbol": "TWSE:3665",
-      "name": "貿聯-KY",
-      "title": "貿聯-KY 法說會(台北晶華酒店)",
-      "importance": "本公司受邀參加元大證券所舉辦之2026年第4季投資論壇，說明營運概況。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "09:30",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
-    },
-    {
-      "date": "2026-12-02",
-      "type": "conference",
-      "symbol": "TWSE:8996",
-      "name": "高力",
-      "title": "高力 法說會(晶華酒店 萬象廳\n(台北市中山北路二段3)",
-      "importance": "公告本公司受邀參加元大證券\n「2026 第四季 元大證券投資論壇」",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "15:00",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "time": "10:40",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-03",
@@ -140,7 +68,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "10:40",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "conference",
+      "symbol": "TWSE:3665",
+      "name": "貿聯-KY",
+      "title": "貿聯-KY 法說會(新加坡)",
+      "importance": "本公司受邀參加台灣證券交易所及富邦證券共同舉辦的台灣企業日，說明營運概況。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "09:00",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-03",
@@ -152,7 +92,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:40",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "conference",
+      "symbol": "TWSE:6213",
+      "name": "聯茂",
+      "title": "聯茂 法說會(The Fullerton Hotel )",
+      "importance": "本公司將於2026/12/03參加富邦金&證交所舉辦之\"台灣企業日\"，就本公司已公布之經營績效等相關資訊做說明。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "09:00",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-03",
@@ -164,7 +116,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:35",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-03",
@@ -176,7 +128,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "13:30",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-03",
@@ -188,7 +140,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "09:00",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-03",
@@ -200,7 +152,31 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:35",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "conference",
+      "symbol": "TPEX:3324",
+      "name": "雙鴻",
+      "title": "雙鴻 法說會(Grand Hyatt Tokyo)",
+      "importance": "本公司受邀參加 Nomura Investment Forum Tokyo 2026",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "08:00",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "conference",
+      "symbol": "TPEX:3491",
+      "name": "昇達科",
+      "title": "昇達科 法說會(台北君悅酒店(台北市信義區松壽路2號))",
+      "importance": "本公司受邀參加國泰證券舉辦之「2026年Q4產業論壇」",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "09:30",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-03",
@@ -212,7 +188,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "09:30",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "conference",
+      "symbol": "TWSE:2337",
+      "name": "旺宏",
+      "title": "旺宏 法說會(台北)",
+      "importance": "本公司受邀參加中國信託證券舉辦之「2026年第四季前瞻論壇」，會中就本公司已公開資訊做說明。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "09:30",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-04",
@@ -224,7 +212,43 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "13:30",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "conference",
+      "symbol": "TWSE:6282",
+      "name": "康舒",
+      "title": "康舒 法說會(富邦金融大樓15F(台北市大安區仁愛路四)",
+      "importance": "受邀參加富邦證券舉辦之法人說明會",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:00",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "conference",
+      "symbol": "TWSE:6285",
+      "name": "啟碁",
+      "title": "啟碁 法說會(台北 W Hotel)",
+      "importance": "本公司受中國信託證券邀請參加「第四季前瞻論壇」，主要內容為公司營運概況",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "11:00",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "conference",
+      "symbol": "TWSE:7769",
+      "name": "鴻勁",
+      "title": "鴻勁 法說會(W Taipei(台北W飯店))",
+      "importance": "本公司受邀參加中國信託證券主辦之2026年第四季前瞻論壇，說明本公司營運概況。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "15:00",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-04",
@@ -235,7 +259,17 @@
       "importance": "權",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-01T19:00:28+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "macro",
+      "name": "美國就業報告(非農/失業率)",
+      "title": "美國就業報告(非農/失業率) 發布",
+      "importance": "high",
+      "level": "high",
+      "source": "FRED release_id 50",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-07",
@@ -247,7 +281,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "conference",
+      "symbol": "TPEX:3081",
+      "name": "聯亞",
+      "title": "聯亞 法說會(高盛證券台北辦公室)",
+      "importance": "本公司受邀參加高盛證券Asia Tech Tour會議，說明本公司之營運概況。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:00",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-07",
@@ -257,7 +303,7 @@
       "importance": "台灣總經",
       "level": "medium_high",
       "source": "官方月度時程(config,標準日推估待校正)",
-      "fetched_at": "2026-12-02T19:28:17+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-08",
@@ -267,7 +313,19 @@
       "importance": "台灣總經",
       "level": "medium_high",
       "source": "官方月度時程(config,標準日推估待校正)",
-      "fetched_at": "2026-12-02T19:28:17+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "conference",
+      "symbol": "TWSE:2327",
+      "name": "國巨*",
+      "title": "國巨* 法說會(台北晶華酒店)",
+      "importance": "本公司於115/12/09受邀參加由凱基證券舉辦之\"2026年第四季凱基證券投資論壇\n\"就公司營運及產業概況向投資機構做",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:00",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-09",
@@ -279,7 +337,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "09:00",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-09",
@@ -291,7 +349,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "11:00",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-09",
@@ -303,7 +361,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "11:00",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "conference",
+      "symbol": "TWSE:3583",
+      "name": "辛耘",
+      "title": "辛耘 法說會(台北晶華酒店(台北市中山區中山北路二段3)",
+      "importance": "本公司受邀參加凱基證券所辦的2026年第四季投資論壇 ，說明2026/Q3財務報告資訊",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:00",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-09",
@@ -315,7 +385,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "09:40",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "conference",
+      "symbol": "TWSE:6526",
+      "name": "達發",
+      "title": "達發 法說會(台北)",
+      "importance": "公告本公司115年12月09日受邀參加凱基證券於台北舉辦之第四季投資論壇，\n簡報資料請參閱公開資訊觀測站。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "11:00",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-09",
@@ -325,7 +407,7 @@
       "importance": "high",
       "level": "high",
       "source": "Fed FOMC 年度日程",
-      "fetched_at": "2026-12-02T19:28:17+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-10",
@@ -337,7 +419,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-10",
@@ -348,7 +430,17 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-01T19:00:28+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "macro",
+      "name": "美國 CPI",
+      "title": "美國 CPI 發布",
+      "importance": "high",
+      "level": "high",
+      "source": "FRED release_id 10",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-10",
@@ -358,7 +450,31 @@
       "importance": "當月營收動能揭曉",
       "level": "medium_high",
       "source": "證交法/公司法 每月 10 日前",
-      "fetched_at": "2026-12-02T19:28:17+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "conference",
+      "symbol": "TWSE:2465",
+      "name": "麗臺",
+      "title": "麗臺 法說會(101大樓一樓資訊展示中心(台北市信義路)",
+      "importance": "公司簡介與營運狀況說明",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "15:30",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "conference",
+      "symbol": "TPEX:8299",
+      "name": "群聯",
+      "title": "群聯 法說會(受邀參加Mega永豐證券安排之實體會議)",
+      "importance": "本公司受邀參加Mega永豐證券舉辦之投資論壇，說明營運績效等。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "13:30",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-15",
@@ -369,7 +485,29 @@
       "importance": "除息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-01T19:00:28+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "macro",
+      "name": "美國 PPI",
+      "title": "美國 PPI 發布",
+      "importance": "medium",
+      "level": "medium",
+      "source": "FRED release_id 46",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "conference",
+      "symbol": "TWSE:6285",
+      "name": "啟碁",
+      "title": "啟碁 法說會(兆豐證券總公司大樓 (台北市中正區忠孝東)",
+      "importance": "本公司受兆豐證券邀請參加「兆豐證券4Q26投資論壇」，主要內容為公司營運概況",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "13:30",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-16",
@@ -379,7 +517,17 @@
       "importance": "期貨/選擇權結算,留意尾盤波動",
       "level": "medium",
       "source": "程式推算(每月第三個週三)",
-      "fetched_at": "2026-12-02T19:28:17+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "macro_tw",
+      "name": "央行理監事會",
+      "title": "中央銀行理監事會(Q4)——利率決議 + 記者會",
+      "importance": "台灣利率政策",
+      "level": "medium_high",
+      "source": "央行官方年度日程",
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     },
     {
       "date": "2026-12-22",
@@ -391,7 +539,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:10",
-      "fetched_at": "2026-11-29T19:00:25+08:00"
+      "fetched_at": "2026-12-03T19:15:18+08:00"
     }
   ]
 }

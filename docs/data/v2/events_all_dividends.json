@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:28:17+08:00",
+  "generated_at": "2026-12-03T19:15:18+08:00",
   "dividends": [
     {
       "code": "00400A",
@@ -16,9 +16,9 @@
       "market": "TWSE"
     },
     {
-      "code": "00406A",
-      "name": "主動中信台灣收益",
-      "date": "2026-12-02",
+      "code": "00404A",
+      "name": "主動聯博動能50",
+      "date": "2026-12-16",
       "kind": "息",
       "market": "TWSE"
     },
@@ -30,6 +30,62 @@
       "market": "TWSE"
     },
     {
+      "code": "00728",
+      "name": "第一金工業30",
+      "date": "2026-12-18",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00730",
+      "name": "富邦臺灣優質高息",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00881",
+      "name": "國泰台灣科技龍頭",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00896",
+      "name": "中信綠能及電動車",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00900",
+      "name": "富邦特選高股息30",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00907",
+      "name": "永豐優息存股",
+      "date": "2026-12-23",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00915",
+      "name": "凱基優選高股息30",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "date": "2026-12-18",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
       "code": "00919",
       "name": "群益台灣精選高息",
       "date": "2026-12-16",
@@ -37,9 +93,30 @@
       "market": "TWSE"
     },
     {
-      "code": "00939",
-      "name": "統一台灣高息動能",
-      "date": "2026-12-01",
+      "code": "00921",
+      "name": "兆豐龍頭等權重",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00926",
+      "name": "凱基全球菁英55",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00934",
+      "name": "中信成長高股息",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00936",
+      "name": "台新永續高息中小",
+      "date": "2026-12-15",
       "kind": "息",
       "market": "TWSE"
     },
@@ -51,8 +128,22 @@
       "market": "TWSE"
     },
     {
+      "code": "00943",
+      "name": "兆豐電子高息等權",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
       "code": "00944",
       "name": "野村趨勢動能高息",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00945B",
+      "name": "凱基美國非投等債",
       "date": "2026-12-16",
       "kind": "息",
       "market": "TWSE"
@@ -65,9 +156,51 @@
       "market": "TWSE"
     },
     {
+      "code": "00952",
+      "name": "凱基台灣AI50",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
       "code": "00953B",
       "name": "群益優選非投等債",
       "date": "2026-12-03",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00961",
+      "name": "FT臺灣永續高息",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00962",
+      "name": "台新AI優息動能",
+      "date": "2026-12-15",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00963",
+      "name": "中信全球高股息",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00964",
+      "name": "中信亞太高股息",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00971",
+      "name": "野村美國研發龍頭",
+      "date": "2026-12-16",
       "kind": "息",
       "market": "TWSE"
     },
@@ -79,9 +212,51 @@
       "market": "TWSE"
     },
     {
-      "code": "00984D",
-      "name": "主動聯博全球非投",
-      "date": "2026-12-01",
+      "code": "009802",
+      "name": "富邦旗艦50",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "009803",
+      "name": "玉山市值動能50",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "009809",
+      "name": "富邦淨零ESG50",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00981A",
+      "name": "主動統一台股增長",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00981T",
+      "name": "平衡凱基雙核收息",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00982D",
+      "name": "主動富邦動態入息",
+      "date": "2026-12-16",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00983D",
+      "name": "主動富邦複合收益",
+      "date": "2026-12-16",
       "kind": "息",
       "market": "TWSE"
     },
@@ -89,6 +264,13 @@
       "code": "00985B",
       "name": "群益ESG投等債0-5",
       "date": "2026-12-03",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00991B",
+      "name": "貝萊德A級公司債",
+      "date": "2026-12-16",
       "kind": "息",
       "market": "TWSE"
     },
@@ -226,34 +408,6 @@
       "market": "TWSE"
     },
     {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "date": "2026-12-01",
-      "kind": "除息",
-      "market": "TPEX"
-    },
-    {
-      "code": "4735",
-      "name": "豪展",
-      "date": "2026-12-01",
-      "kind": "除息",
-      "market": "TPEX"
-    },
-    {
-      "code": "00950B",
-      "name": "凱基A級公司債",
-      "date": "2026-12-02",
-      "kind": "除息",
-      "market": "TPEX"
-    },
-    {
-      "code": "00966B",
-      "name": "統一ESG投等債15+",
-      "date": "2026-12-02",
-      "kind": "除息",
-      "market": "TPEX"
-    },
-    {
       "code": "00959B",
       "name": "大華投等美債15Y+",
       "date": "2026-12-03",
@@ -317,9 +471,254 @@
       "market": "TPEX"
     },
     {
+      "code": "00942B",
+      "name": "台新美A公司債20+",
+      "date": "2026-12-15",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00970B",
+      "name": "台新BBB投等債20+",
+      "date": "2026-12-15",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00980B",
+      "name": "台新特選IG債10+",
+      "date": "2026-12-15",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00989B",
+      "name": "台新美國非投等債",
+      "date": "2026-12-15",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
       "code": "8299",
       "name": "群聯",
       "date": "2026-12-15",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00687B",
+      "name": "國泰20年美債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00740B",
+      "name": "富邦全球投等債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00741B",
+      "name": "富邦全球非投等債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00764B",
+      "name": "群益25年美債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00772B",
+      "name": "中信高評級公司債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00773B",
+      "name": "中信優先金融債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00777B",
+      "name": "凱基AAA至A公司債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00778B",
+      "name": "凱基金融債20+",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00779B",
+      "name": "凱基美債25+",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00781B",
+      "name": "國泰A級科技債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00792B",
+      "name": "群益A級公司債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00840B",
+      "name": "凱基IG精選15+",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00853B",
+      "name": "統一美債10年Aa-A",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00859B",
+      "name": "群益0-1年美債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00862B",
+      "name": "中信投資級公司債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00863B",
+      "name": "中信全球電信債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00890B",
+      "name": "凱基ESG BBB債15+",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00933B",
+      "name": "國泰10Y+金融債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00937B",
+      "name": "群益ESG投等債20+",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00948B",
+      "name": "中信優息投資級債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00955",
+      "name": "中信日本商社",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00957B",
+      "name": "兆豐US優選投等債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00980D",
+      "name": "主動聯博投等入息",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00980T",
+      "name": "平衡凱基美國TOP",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00981D",
+      "name": "主動中信非投等債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00982B",
+      "name": "FT投資級債20+",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00985D",
+      "name": "主動貝萊德優投等",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00988B",
+      "name": "玉山嚴選非投債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00992B",
+      "name": "街口優息非投債",
+      "date": "2026-12-16",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00986D",
+      "name": "主動復華金融債息",
+      "date": "2026-12-17",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00998A",
+      "name": "主動復華金融股息",
+      "date": "2026-12-17",
       "kind": "除息",
       "market": "TPEX"
     },
@@ -331,9 +730,86 @@
       "market": "TPEX"
     },
     {
+      "code": "00981B",
+      "name": "第一金優選非投債",
+      "date": "2026-12-18",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
       "code": "5278",
       "name": "尚凡*",
       "date": "2026-12-18",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00697B",
+      "name": "元大美債7-10",
+      "date": "2026-12-21",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00751B",
+      "name": "元大AAA至A公司債",
+      "date": "2026-12-21",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00787B",
+      "name": "元大10年IG醫療債",
+      "date": "2026-12-21",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00967B",
+      "name": "元大優息美債",
+      "date": "2026-12-21",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00968B",
+      "name": "元大優息投等債",
+      "date": "2026-12-21",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00836B",
+      "name": "永豐10年A公司債",
+      "date": "2026-12-23",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00856B",
+      "name": "永豐1-3年美公債",
+      "date": "2026-12-23",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00857B",
+      "name": "永豐20年美公債",
+      "date": "2026-12-23",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00958B",
+      "name": "永豐ESG銀行債15+",
+      "date": "2026-12-23",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "00990B",
+      "name": "國泰收益非投等債",
+      "date": "2026-12-23",
       "kind": "除息",
       "market": "TPEX"
     },
