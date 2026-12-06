@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-05T19:19:39",
+  "generated_at": "2026-12-06T19:16:22",
   "rules": {
     "n_threshold": 3,
     "calculation": "equal_weight_average",
@@ -725,7 +725,7 @@
       "n": 24,
       "n_traded": 24,
       "n_excluded": 0,
-      "return_pct": -3.57,
+      "return_pct": -3.56,
       "rankable": true,
       "members": [
         {
@@ -863,7 +863,7 @@
         {
           "code": "TWSE:2345",
           "name": "智邦",
-          "return_pct": -9.01,
+          "return_pct": -8.66,
           "excluded": false
         },
         {
@@ -1045,7 +1045,7 @@
       "n": 18,
       "n_traded": 18,
       "n_excluded": 0,
-      "return_pct": -3.83,
+      "return_pct": -3.81,
       "rankable": true,
       "members": [
         {
@@ -1153,7 +1153,7 @@
         {
           "code": "TWSE:2345",
           "name": "智邦",
-          "return_pct": -9.01,
+          "return_pct": -8.66,
           "excluded": false
         }
       ]
@@ -1353,7 +1353,7 @@
       "n": 12,
       "n_traded": 12,
       "n_excluded": 0,
-      "return_pct": -4.32,
+      "return_pct": -4.29,
       "rankable": true,
       "members": [
         {
@@ -1417,15 +1417,15 @@
           "excluded": false
         },
         {
-          "code": "TPEX:3081",
-          "name": "聯亞",
-          "return_pct": -8.74,
+          "code": "TWSE:2345",
+          "name": "智邦",
+          "return_pct": -8.66,
           "excluded": false
         },
         {
-          "code": "TWSE:2345",
-          "name": "智邦",
-          "return_pct": -9.01,
+          "code": "TPEX:3081",
+          "name": "聯亞",
+          "return_pct": -8.74,
           "excluded": false
         }
       ]
@@ -1585,7 +1585,7 @@
       "n": 9,
       "n_traded": 9,
       "n_excluded": 0,
-      "return_pct": -5.31,
+      "return_pct": -5.27,
       "rankable": true,
       "members": [
         {
@@ -1631,15 +1631,15 @@
           "excluded": false
         },
         {
-          "code": "TPEX:3081",
-          "name": "聯亞",
-          "return_pct": -8.74,
+          "code": "TWSE:2345",
+          "name": "智邦",
+          "return_pct": -8.66,
           "excluded": false
         },
         {
-          "code": "TWSE:2345",
-          "name": "智邦",
-          "return_pct": -9.01,
+          "code": "TPEX:3081",
+          "name": "聯亞",
+          "return_pct": -8.74,
           "excluded": false
         }
       ]
@@ -5019,6 +5019,70 @@
       ]
     },
     {
+      "tag": "DPU",
+      "n": 1,
+      "n_traded": 1,
+      "n_excluded": 0,
+      "return_pct": -8.66,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2345",
+          "name": "智邦",
+          "return_pct": -8.66,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "白牌交換器(800G/1.6T)",
+      "n": 1,
+      "n_traded": 1,
+      "n_excluded": 0,
+      "return_pct": -8.66,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2345",
+          "name": "智邦",
+          "return_pct": -8.66,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "AI加速卡模組",
+      "n": 1,
+      "n_traded": 1,
+      "n_excluded": 0,
+      "return_pct": -8.66,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2345",
+          "name": "智邦",
+          "return_pct": -8.66,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "Scale-out",
+      "n": 1,
+      "n_traded": 1,
+      "n_excluded": 0,
+      "return_pct": -8.66,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2345",
+          "name": "智邦",
+          "return_pct": -8.66,
+          "excluded": false
+        }
+      ]
+    },
+    {
       "tag": "CW雷射/EML磊晶(光源)",
       "n": 1,
       "n_traded": 1,
@@ -5030,70 +5094,6 @@
           "code": "TPEX:3081",
           "name": "聯亞",
           "return_pct": -8.74,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "DPU",
-      "n": 1,
-      "n_traded": 1,
-      "n_excluded": 0,
-      "return_pct": -9.01,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2345",
-          "name": "智邦",
-          "return_pct": -9.01,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "白牌交換器(800G/1.6T)",
-      "n": 1,
-      "n_traded": 1,
-      "n_excluded": 0,
-      "return_pct": -9.01,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2345",
-          "name": "智邦",
-          "return_pct": -9.01,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "AI加速卡模組",
-      "n": 1,
-      "n_traded": 1,
-      "n_excluded": 0,
-      "return_pct": -9.01,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2345",
-          "name": "智邦",
-          "return_pct": -9.01,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "Scale-out",
-      "n": 1,
-      "n_traded": 1,
-      "n_excluded": 0,
-      "return_pct": -9.01,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2345",
-          "name": "智邦",
-          "return_pct": -9.01,
           "excluded": false
         }
       ]
