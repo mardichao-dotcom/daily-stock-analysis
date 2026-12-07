@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:22:18+08:00",
+  "generated_at": "2026-12-07T08:30:20+08:00",
   "sources": [
     "中央社財經",
     "經濟日報",
@@ -8,8 +8,186 @@
   "sources_failed": [],
   "keyword_alert": null,
   "retained_days": 3,
-  "count": 28,
+  "count": 45,
   "items": [
+    {
+      "title": "輝達重查出貨、交易新制上路　法人：台股力守4萬點",
+      "source": "經濟日報",
+      "published_at": "2026-12-07T08:12:25+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://money.udn.com/money/story/5612/9924143",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "輝達要求暫停出貨 華碩、仁寶聲明營運正常",
+      "source": "經濟日報",
+      "published_at": "2026-12-07T02:18:01+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://money.udn.com/money/story/5612/9923884",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "科管院士論壇 擬培育 AI 人才",
+      "source": "經濟日報",
+      "published_at": "2026-12-07T01:40:59+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://money.udn.com/money/story/5612/9923780",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "用 AI 小玩具打開新市場 Meta 推 Muse Charm 期待什麼？",
+      "source": "經濟日報",
+      "published_at": "2026-12-06T23:51:47+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://money.udn.com/money/story/11162/9923945",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "美國狂追輝達晶片流向 AI 鏈「KYC」議題浮上檯面 大廠怎麼落實",
+      "source": "經濟日報",
+      "published_at": "2026-12-06T23:49:19+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://money.udn.com/money/story/11162/9923942",
+      "matched_keywords": [
+        "輝達",
+        "AI"
+      ]
+    },
+    {
+      "title": "輝達急喊卡台廠出貨？嚴防AI伺服器違規轉運中國 經部證實三點",
+      "source": "鉅亨網",
+      "published_at": "2026-12-06T23:08:59+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://news.cnyes.com/news/id/6682116",
+      "matched_keywords": [
+        "輝達",
+        "AI"
+      ]
+    },
+    {
+      "title": "共同社：日銀告知政府下週決策會議擬升息1碼",
+      "source": "中央社財經",
+      "published_at": "2026-12-06T20:19:51+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612060175.aspx",
+      "matched_keywords": [
+        "升息"
+      ]
+    },
+    {
+      "title": "輝達重查出貨震動供應鏈　法人估影響伺服器組裝、ASIC無礙",
+      "source": "中央社財經",
+      "published_at": "2026-12-06T16:16:53+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612060122.aspx",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "晶片業者尋求降低對輝達依賴　SK海力士台積電面臨營收集中風險",
+      "source": "中央社財經",
+      "published_at": "2026-12-06T14:51:09+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612060102.aspx",
+      "matched_keywords": [
+        "台積電",
+        "輝達"
+      ]
+    },
+    {
+      "title": "華碩重訊駁斥輝達停出AI伺服器傳聞 強調出貨合規正常",
+      "source": "鉅亨網",
+      "published_at": "2026-12-06T14:39:54+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://news.cnyes.com/news/id/6681925",
+      "matched_keywords": [
+        "輝達",
+        "AI"
+      ]
+    },
+    {
+      "title": "輝達AI伺服器暫停出貨風波延燒 仁寶澄清：並非事實、伺服器業務一切正常",
+      "source": "鉅亨網",
+      "published_at": "2026-12-06T14:25:58+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://news.cnyes.com/news/id/6681922",
+      "matched_keywords": [
+        "輝達",
+        "AI"
+      ]
+    },
+    {
+      "title": "台股進入類股分化期 法人：聚焦FOMC、美CPI風向二大變數",
+      "source": "鉅亨網",
+      "published_at": "2026-12-06T13:22:54+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://news.cnyes.com/news/id/6680915",
+      "matched_keywords": [
+        "CPI",
+        "FOMC"
+      ]
+    },
+    {
+      "title": "輝達加強出口審查　仁寶華碩否認暫停出貨",
+      "source": "中央社財經",
+      "published_at": "2026-12-06T12:43:42+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612060063.aspx",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "輝達延遲季報及升息預期　法人：台股恐回測4萬點",
+      "source": "中央社財經",
+      "published_at": "2026-12-06T11:45:03+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612060045.aspx",
+      "matched_keywords": [
+        "輝達",
+        "升息"
+      ]
+    },
+    {
+      "title": "美10月通膨創3年新高　市場預期聯準會下週將重啟升息",
+      "source": "中央社財經",
+      "published_at": "2026-12-06T11:10:35+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612060032.aspx",
+      "matched_keywords": [
+        "升息"
+      ]
+    },
+    {
+      "title": "CBS：輝達核心夥伴偉仕佳杰有中國政府持股、與解放軍有關連",
+      "source": "中央社財經",
+      "published_at": "2026-12-05T23:44:11+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612050226.aspx",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "輝達重查出貨　專家：台積電影響小、組裝廠防庫存",
+      "source": "中央社財經",
+      "published_at": "2026-12-05T17:57:28+08:00",
+      "fetched_at": "2026-12-07T08:30:20+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612050183.aspx",
+      "matched_keywords": [
+        "台積電",
+        "輝達"
+      ]
+    },
     {
       "title": "川普出席台積電亞利桑那州擴廠動土　金色鏟子帶上空軍一號",
       "source": "中央社財經",
