@@ -1,62 +1,29 @@
 {
-  "generated_at": "2026-12-08T19:00:44+08:00",
-  "data_through": "2026-12-08",
-  "conference_stale": true,
-  "conference_source_date": "2026-12-07",
+  "generated_at": "2026-12-09T19:01:51+08:00",
+  "data_through": "2026-12-09",
+  "conference_stale": false,
+  "conference_source_date": "2026-12-09",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-08",
-  "macro_count": 7,
-  "conference_count": 18,
+  "dividend_source_date": "2026-12-09",
+  "macro_count": 8,
+  "conference_count": 21,
   "dividend_count": 2,
   "config_warnings": [
-    "台灣 CPI config 已過期(最後 2026-12-07),請更新 tw_macro_dates.json"
+    "台灣 CPI config 已過期(最後 2026-12-07),請更新 tw_macro_dates.json",
+    "台灣出口 config 已過期(最後 2026-12-08),請更新 tw_macro_dates.json"
   ],
   "events": [
     {
-      "date": "2026-12-07",
-      "type": "conference",
-      "symbol": "TWSE:2308",
-      "name": "台達電",
-      "title": "台達電 法說會(元大證券辦公室)",
-      "importance": "本公司受元大證券邀請，將於上述時間地點，向法人投資者說明本公司115年第3季之財務報告相關資訊。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:30",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
-    },
-    {
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "type": "conference",
       "symbol": "TWSE:2313",
       "name": "華通",
-      "title": "華通 法說會(Nomura Singapore Lim)",
+      "title": "華通 法說會(Four Seasons Hotel H)",
       "importance": "本公司受邀參加野村證券舉辦之「Nomura Taiwan Corporate Day 2026 in Singapore",
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "09:00",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
-    },
-    {
-      "date": "2026-12-07",
-      "type": "conference",
-      "symbol": "TPEX:3081",
-      "name": "聯亞",
-      "title": "聯亞 法說會(高盛證券台北辦公室)",
-      "importance": "本公司受邀參加高盛證券Asia Tech Tour會議，說明本公司之營運概況。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:00",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
-    },
-    {
-      "date": "2026-12-08",
-      "type": "macro_tw",
-      "name": "台灣出口統計",
-      "title": "財政部 進出口貿易統計發布",
-      "importance": "台灣總經",
-      "level": "medium_high",
-      "source": "官方月度時程(config,標準日推估待校正)",
-      "fetched_at": "2026-12-08T19:00:44+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-09",
@@ -68,7 +35,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-09",
@@ -80,7 +47,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "09:00",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "conference",
+      "symbol": "TWSE:2408",
+      "name": "南亞科",
+      "title": "南亞科 法說會(台北晶華酒店)",
+      "importance": "本公司財務業務相關資訊說明",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "09:10",
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-09",
@@ -92,7 +71,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "11:00",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "conference",
+      "symbol": "TWSE:3231",
+      "name": "緯創",
+      "title": "緯創 法說會(台北晶華酒店)",
+      "importance": "本公司受邀參加凱基證券舉辦之法人說明會，說明本公司業務簡介及現況說",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "09:00",
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-09",
@@ -104,7 +95,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "11:00",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-09",
@@ -116,7 +107,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-09",
@@ -128,7 +119,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "09:40",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-09",
@@ -140,7 +131,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "11:00",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-09",
@@ -150,7 +141,19 @@
       "importance": "high",
       "level": "high",
       "source": "Fed FOMC 年度日程",
-      "fetched_at": "2026-12-08T19:00:44+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "conference",
+      "symbol": "TWSE:2383",
+      "name": "台光電",
+      "title": "台光電 法說會(台北)",
+      "importance": "本公司受邀參加群益證券舉辦之法人說明會，說明本公司之營運概況。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "15:00",
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-10",
@@ -162,7 +165,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "13:30",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "conference",
+      "symbol": "TWSE:3661",
+      "name": "世芯-KY",
+      "title": "世芯-KY 法說會(玉山金控 (台北市民生東路三段115號5)",
+      "importance": "受邀參加玉山證券座談會，說明本公司營運及業務狀況",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:30",
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-10",
@@ -174,7 +189,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "conference",
+      "symbol": "TWSE:4958",
+      "name": "臻鼎-KY",
+      "title": "臻鼎-KY 法說會(台北茹曦酒店 \n(地址: 台北市松山區敦)",
+      "importance": "本公司受邀參加群益證券舉辦之4Q26投資論壇，說明PCB產業展望、公司營運績效相關資訊。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "15:00",
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-10",
@@ -186,7 +213,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-10",
@@ -197,7 +224,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-08T19:00:44+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-10",
@@ -207,7 +234,7 @@
       "importance": "high",
       "level": "high",
       "source": "FRED release_id 10",
-      "fetched_at": "2026-12-08T19:00:44+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-10",
@@ -217,7 +244,7 @@
       "importance": "當月營收動能揭曉",
       "level": "medium_high",
       "source": "證交法/公司法 每月 10 日前",
-      "fetched_at": "2026-12-08T19:00:44+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-11",
@@ -229,7 +256,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:30",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-15",
@@ -241,7 +268,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "13:30",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-15",
@@ -252,7 +279,7 @@
       "importance": "除息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-08T19:00:44+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-15",
@@ -262,7 +289,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 46",
-      "fetched_at": "2026-12-08T19:00:44+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-16",
@@ -274,7 +301,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "13:30",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-16",
@@ -284,7 +311,7 @@
       "importance": "期貨/選擇權結算,留意尾盤波動",
       "level": "medium",
       "source": "程式推算(每月第三個週三)",
-      "fetched_at": "2026-12-08T19:00:44+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-17",
@@ -296,7 +323,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-17",
@@ -306,7 +333,7 @@
       "importance": "台灣利率政策",
       "level": "medium_high",
       "source": "央行官方年度日程",
-      "fetched_at": "2026-12-08T19:00:44+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     },
     {
       "date": "2026-12-22",
@@ -318,7 +345,27 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:10",
-      "fetched_at": "2026-12-07T19:00:49+08:00"
+      "fetched_at": "2026-12-09T19:01:51+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "macro",
+      "name": "美國 GDP",
+      "title": "美國 GDP 發布",
+      "importance": "medium",
+      "level": "medium",
+      "source": "FRED release_id 53",
+      "fetched_at": "2026-12-09T19:01:51+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "macro",
+      "name": "美國 PCE / 個人收支",
+      "title": "美國 PCE / 個人收支 發布",
+      "importance": "medium",
+      "level": "medium",
+      "source": "FRED release_id 54",
+      "fetched_at": "2026-12-09T19:01:51+08:00"
     }
   ]
 }
