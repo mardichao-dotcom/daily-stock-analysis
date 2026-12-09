@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:45:43+08:00",
+  "generated_at": "2026-12-09T08:35:23+08:00",
   "sources": [],
   "sources_failed": [
     "中央社財經: <urlopen error [Errno 8] nodename nor servname provided, or ",
@@ -8,7 +8,7 @@
   ],
   "keyword_alert": null,
   "retained_days": 3,
-  "count": 17,
+  "count": 15,
   "items": [
     {
       "title": "輝達重查出貨、交易新制上路　法人：台股力守4萬點",
@@ -165,27 +165,6 @@
       "url": "https://www.cna.com.tw/news/aopl/202612060032.aspx",
       "matched_keywords": [
         "升息"
-      ]
-    },
-    {
-      "title": "CBS：輝達核心夥伴偉仕佳杰有中國政府持股、與解放軍有關連",
-      "source": "中央社財經",
-      "published_at": "2026-12-05T23:44:11+08:00",
-      "fetched_at": "2026-12-07T08:30:20+08:00",
-      "url": "https://www.cna.com.tw/news/aopl/202612050226.aspx",
-      "matched_keywords": [
-        "輝達"
-      ]
-    },
-    {
-      "title": "輝達重查出貨　專家：台積電影響小、組裝廠防庫存",
-      "source": "中央社財經",
-      "published_at": "2026-12-05T17:57:28+08:00",
-      "fetched_at": "2026-12-07T08:30:20+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612050183.aspx",
-      "matched_keywords": [
-        "台積電",
-        "輝達"
       ]
     }
   ]
