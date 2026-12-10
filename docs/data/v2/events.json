@@ -1,148 +1,18 @@
 {
-  "generated_at": "2026-12-09T19:01:51+08:00",
-  "data_through": "2026-12-09",
+  "generated_at": "2026-12-10T19:00:15+08:00",
+  "data_through": "2026-12-10",
   "conference_stale": false,
-  "conference_source_date": "2026-12-09",
+  "conference_source_date": "2026-12-10",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-09",
-  "macro_count": 8,
-  "conference_count": 21,
-  "dividend_count": 2,
+  "dividend_source_date": "2026-12-10",
+  "macro_count": 7,
+  "conference_count": 13,
+  "dividend_count": 3,
   "config_warnings": [
     "台灣 CPI config 已過期(最後 2026-12-07),請更新 tw_macro_dates.json",
     "台灣出口 config 已過期(最後 2026-12-08),請更新 tw_macro_dates.json"
   ],
   "events": [
-    {
-      "date": "2026-12-09",
-      "type": "conference",
-      "symbol": "TWSE:2313",
-      "name": "華通",
-      "title": "華通 法說會(Four Seasons Hotel H)",
-      "importance": "本公司受邀參加野村證券舉辦之「Nomura Taiwan Corporate Day 2026 in Singapore",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "09:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "conference",
-      "symbol": "TWSE:2327",
-      "name": "國巨*",
-      "title": "國巨* 法說會(台北晶華酒店)",
-      "importance": "本公司於115/12/09受邀參加由凱基證券舉辦之\"2026年第四季凱基證券投資論壇\n\"就公司營運及產業概況向投資機構做",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "conference",
-      "symbol": "TWSE:2382",
-      "name": "廣達",
-      "title": "廣達 法說會(晶華酒店)",
-      "importance": "本公司受邀參加凱基證券所舉辦之2026年第四季投資論壇就本公司目前之營運概況，作回顧及展望說明",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "09:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "conference",
-      "symbol": "TWSE:2408",
-      "name": "南亞科",
-      "title": "南亞科 法說會(台北晶華酒店)",
-      "importance": "本公司財務業務相關資訊說明",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "09:10",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "conference",
-      "symbol": "TWSE:3189",
-      "name": "景碩",
-      "title": "景碩 法說會(台北市君悅飯店)",
-      "importance": "向法人說明產業狀況與本公司經營績效",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "11:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "conference",
-      "symbol": "TWSE:3231",
-      "name": "緯創",
-      "title": "緯創 法說會(台北晶華酒店)",
-      "importance": "本公司受邀參加凱基證券舉辦之法人說明會，說明本公司業務簡介及現況說",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "09:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "conference",
-      "symbol": "TWSE:3533",
-      "name": "嘉澤",
-      "title": "嘉澤 法說會(台北晶華酒店四樓)",
-      "importance": "本公司受邀參加凱基證券股份有限公司舉辦之2026年第四季投資論壇，說明本公司之營運概況、財務及業務相關訊息",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "11:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "conference",
-      "symbol": "TWSE:3583",
-      "name": "辛耘",
-      "title": "辛耘 法說會(台北晶華酒店(台北市中山區中山北路二段3)",
-      "importance": "本公司受邀參加凱基證券所辦的2026年第四季投資論壇 ，說明2026/Q3財務報告資訊",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "conference",
-      "symbol": "TWSE:3665",
-      "name": "貿聯-KY",
-      "title": "貿聯-KY 法說會(台北晶華酒店)",
-      "importance": "本公司受邀參加凱基證券所舉辦之2026年第4季投資論壇，說明營運概況。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "09:40",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "conference",
-      "symbol": "TWSE:6526",
-      "name": "達發",
-      "title": "達發 法說會(台北)",
-      "importance": "公告本公司115年12月09日受邀參加凱基證券於台北舉辦之第四季投資論壇，\n簡報資料請參閱公開資訊觀測站。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "11:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "macro",
-      "name": "FOMC 利率決議",
-      "title": "Fed FOMC 利率決議 + 經濟預測(SEP)",
-      "importance": "high",
-      "level": "high",
-      "source": "Fed FOMC 年度日程",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
     {
       "date": "2026-12-10",
       "type": "conference",
@@ -153,7 +23,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-10",
@@ -165,19 +35,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "13:30",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "conference",
-      "symbol": "TWSE:3661",
-      "name": "世芯-KY",
-      "title": "世芯-KY 法說會(玉山金控 (台北市民生東路三段115號5)",
-      "importance": "受邀參加玉山證券座談會，說明本公司營運及業務狀況",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:30",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-10",
@@ -189,7 +47,19 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "conference",
+      "symbol": "TWSE:3661",
+      "name": "世芯-KY",
+      "title": "世芯-KY 法說會(玉山金控 (台北市民生東路三段115號5)",
+      "importance": "受邀參加玉山證券座談會，說明本公司營運及業務狀況",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:30",
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-10",
@@ -201,7 +71,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-10",
@@ -213,7 +83,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-10",
@@ -224,7 +94,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-10",
@@ -234,7 +104,7 @@
       "importance": "high",
       "level": "high",
       "source": "FRED release_id 10",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-10",
@@ -244,7 +114,7 @@
       "importance": "當月營收動能揭曉",
       "level": "medium_high",
       "source": "證交法/公司法 每月 10 日前",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-11",
@@ -256,7 +126,31 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:30",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "conference",
+      "symbol": "TWSE:2609",
+      "name": "陽明",
+      "title": "陽明 法說會(線上法說會)",
+      "importance": "本公司受邀參加由群益金鼎證券股份有限公司舉辦之線上法人說明會，說明本公司之營運概況、財務及業務相關資訊。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:00",
+      "fetched_at": "2026-12-10T19:00:15+08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "conference",
+      "symbol": "TWSE:6213",
+      "name": "聯茂",
+      "title": "聯茂 法說會(兆豐金證券總公司(台北市中正區忠孝東路二)",
+      "importance": "本公司將於2026/12/15參加兆豐金舉辦之\"2026Q4投資論壇\"，就本公司已公布之經營績效等相關資訊做說明。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:50",
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-15",
@@ -268,7 +162,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "13:30",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-15",
@@ -279,7 +173,7 @@
       "importance": "除息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-15",
@@ -289,7 +183,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 46",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-16",
@@ -301,7 +195,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "13:30",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-16",
@@ -311,7 +205,7 @@
       "importance": "期貨/選擇權結算,留意尾盤波動",
       "level": "medium",
       "source": "程式推算(每月第三個週三)",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-17",
@@ -323,7 +217,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-17",
@@ -333,7 +227,7 @@
       "importance": "台灣利率政策",
       "level": "medium_high",
       "source": "央行官方年度日程",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-22",
@@ -345,7 +239,18 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:10",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "dividend",
+      "symbol": "TWSE:2474",
+      "name": "可成",
+      "title": "可成 除息日",
+      "importance": "息",
+      "level": "medium",
+      "source": "TWSE/TPEx 除權除息預告表",
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-23",
@@ -355,7 +260,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 53",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     },
     {
       "date": "2026-12-23",
@@ -365,7 +270,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 54",
-      "fetched_at": "2026-12-09T19:01:51+08:00"
+      "fetched_at": "2026-12-10T19:00:15+08:00"
     }
   ]
 }
