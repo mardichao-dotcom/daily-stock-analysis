@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:00:15+08:00",
+  "generated_at": "2026-12-11T19:00:25+08:00",
   "dividends": [
     {
       "code": "00401A",
@@ -138,13 +138,6 @@
       "code": "00936",
       "name": "台新永續高息中小",
       "date": "2026-12-15",
-      "kind": "息",
-      "market": "TWSE"
-    },
-    {
-      "code": "00940",
-      "name": "元大台灣價值高息",
-      "date": "2026-12-10",
       "kind": "息",
       "market": "TWSE"
     },
@@ -317,13 +310,6 @@
       "market": "TWSE"
     },
     {
-      "code": "2330",
-      "name": "台積電",
-      "date": "2026-12-10",
-      "kind": "息",
-      "market": "TWSE"
-    },
-    {
       "code": "2474",
       "name": "可成",
       "date": "2026-12-23",
@@ -366,20 +352,6 @@
       "market": "TWSE"
     },
     {
-      "code": "6438",
-      "name": "迅得",
-      "date": "2026-12-10",
-      "kind": "息",
-      "market": "TWSE"
-    },
-    {
-      "code": "6657",
-      "name": "華安",
-      "date": "2026-12-10",
-      "kind": "權",
-      "market": "TWSE"
-    },
-    {
       "code": "6924",
       "name": "榮惠-KY創",
       "date": "2026-12-22",
@@ -394,32 +366,18 @@
       "market": "TWSE"
     },
     {
+      "code": "7631",
+      "name": "聚賢研發-創",
+      "date": "2026-12-30",
+      "kind": "息",
+      "market": "TWSE"
+    },
+    {
       "code": "8070",
       "name": "長華*",
       "date": "2026-12-17",
       "kind": "息",
       "market": "TWSE"
-    },
-    {
-      "code": "6596",
-      "name": "寬宏藝術",
-      "date": "2026-12-10",
-      "kind": "除權",
-      "market": "TPEX"
-    },
-    {
-      "code": "7715",
-      "name": "裕山",
-      "date": "2026-12-10",
-      "kind": "除權",
-      "market": "TPEX"
-    },
-    {
-      "code": "8942",
-      "name": "森鉅",
-      "date": "2026-12-10",
-      "kind": "除息",
-      "market": "TPEX"
     },
     {
       "code": "6725",
@@ -790,6 +748,27 @@
       "name": "上奇",
       "date": "2026-12-23",
       "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "6231",
+      "name": "系微",
+      "date": "2026-12-24",
+      "kind": "除權",
+      "market": "TPEX"
+    },
+    {
+      "code": "6629",
+      "name": "泰金-KY",
+      "date": "2026-12-28",
+      "kind": "除息",
+      "market": "TPEX"
+    },
+    {
+      "code": "7728",
+      "name": "光焱科技",
+      "date": "2026-12-28",
+      "kind": "除權",
       "market": "TPEX"
     },
     {
