@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-10T08:30:00+08:00",
+  "generated_at": "2026-12-11T08:30:01+08:00",
   "sources_ok": 7,
   "sources_failed": 0,
   "errors": [],
   "data": {
     "taiex": {
       "label": "加權指數",
-      "value": 38633.29,
+      "value": 38880.12,
       "source": "TWSE OpenAPI MI_INDEX",
-      "change": -343.52,
-      "change_pct": 0.88,
-      "date": "2026-12-09"
+      "change": 246.83,
+      "change_pct": 0.64,
+      "date": "2026-12-10"
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7258.07,
+      "value": 7046.57,
       "source": "yfinance ^GSPC",
-      "change": 0.99,
-      "change_pct": 0.01
+      "change": -211.5,
+      "change_pct": -2.91
     },
     "nasdaq": {
       "label": "Nasdaq",
-      "value": 24063.38,
+      "value": 23334.34,
       "source": "yfinance ^IXIC",
-      "change": 37.27,
-      "change_pct": 0.16
+      "change": -729.04,
+      "change_pct": -3.03
     },
     "vix": {
       "label": "VIX 恐慌",
-      "value": 20.73,
+      "value": 26.23,
       "source": "yfinance ^VIX",
-      "change": -1.1,
-      "change_pct": -5.04
+      "change": 5.5,
+      "change_pct": 26.53
     },
     "nikkei": {
       "label": "日經 225",
-      "value": 60374.94,
+      "value": 57814.43,
       "source": "yfinance ^N225",
-      "change": 362.61,
-      "change_pct": 0.6
+      "change": -1540.56,
+      "change_pct": -2.6
     },
     "dxy": {
       "label": "美元指數",
-      "value": 104.58,
+      "value": 105.7,
       "source": "yfinance DX-Y.NYB",
-      "change": -0.16,
-      "change_pct": -0.15
+      "change": 1.05,
+      "change_pct": 1.0
     },
     "margin": {
       "label": "融資餘額",
-      "value": 5627.7,
+      "value": 5676.8,
       "source": "TWSE MI_MARGN(MS)+ TPEx margin/balance(金額彙總)",
-      "change": -78.4,
-      "change_pct": -1.37,
-      "date": "2026-12-09",
+      "change": 49.1,
+      "change_pct": 0.87,
+      "date": "2026-12-10",
       "unit": "億元",
-      "streak": -1,
+      "streak": 1,
       "percentile": 40,
       "history_days": 252
     }

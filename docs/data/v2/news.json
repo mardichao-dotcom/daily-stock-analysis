@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:30:17+08:00",
+  "generated_at": "2026-12-11T08:30:12+08:00",
   "sources": [
     "中央社財經",
     "經濟日報",
@@ -8,8 +8,151 @@
   "sources_failed": [],
   "keyword_alert": null,
   "retained_days": 3,
-  "count": 27,
+  "count": 41,
   "items": [
+    {
+      "title": "AI疑慮與升息預期夾擊　美股收盤盡墨道瓊跌逾1500點",
+      "source": "中央社財經",
+      "published_at": "2026-12-11T05:28:20+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612110015.aspx",
+      "matched_keywords": [
+        "AI",
+        "升息"
+      ]
+    },
+    {
+      "title": "輝達點名有台廠涉及違規 10-Q 季報增列近7,000字風險因素",
+      "source": "經濟日報",
+      "published_at": "2026-12-11T03:54:59+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://money.udn.com/money/story/5612/9933242",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "意外！美共和黨議員反 AI 基建 影響逾6兆元投資 牽動台廠出貨",
+      "source": "經濟日報",
+      "published_at": "2026-12-11T03:36:23+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://money.udn.com/money/story/5612/9933160",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "輝達點名有台廠涉及違規 市場憂有未爆彈？業者自清「不是我」",
+      "source": "經濟日報",
+      "published_at": "2026-12-11T03:30:11+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://money.udn.com/money/story/5612/9933166",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "對聯準會升息表失望　川普仍挺華許稱不願與理事會衝突",
+      "source": "中央社財經",
+      "published_at": "2026-12-11T02:36:00+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612110007.aspx",
+      "matched_keywords": [
+        "升息"
+      ]
+    },
+    {
+      "title": "美通膨數據強化聯準會再度升息預期　歐股收黑",
+      "source": "中央社財經",
+      "published_at": "2026-12-11T01:28:55+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612110005.aspx",
+      "matched_keywords": [
+        "升息"
+      ]
+    },
+    {
+      "title": "美國通膨數據再引發升息預期　華爾街股市開低",
+      "source": "中央社財經",
+      "published_at": "2026-12-10T23:06:33+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612100363.aspx",
+      "matched_keywords": [
+        "升息"
+      ]
+    },
+    {
+      "title": "AI、半導體需求續旺 機械公會莊大立：明年機械景氣穩步向上",
+      "source": "經濟日報",
+      "published_at": "2026-12-10T22:18:04+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://money.udn.com/money/story/5612/9933123",
+      "matched_keywords": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "美國11月CPI年增3.7%、月減0.1%　均符合市場預期",
+      "source": "中央社財經",
+      "published_at": "2026-12-10T22:01:09+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612100353.aspx",
+      "matched_keywords": [
+        "CPI"
+      ]
+    },
+    {
+      "title": "華航、長榮航11月營收登高　客運強勢AI貨運熱",
+      "source": "中央社財經",
+      "published_at": "2026-12-10T21:10:40+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612100342.aspx",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Fed升息1碼不夠將加碼！台股恐再探底？野村曝3大築底訊號 點名AI「新主角」",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T20:36:17+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://news.cnyes.com/news/id/6689397",
+      "matched_keywords": [
+        "AI",
+        "升息"
+      ]
+    },
+    {
+      "title": "輝達財報11大未爆彈驚見台灣！經部急回應：擴大管制先進晶片",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T19:01:32+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://news.cnyes.com/news/id/6675581",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "輝達晶片出口風波延燒 童子賢：台灣不是美國CIA或FBI不必選邊站",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T18:37:54+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://news.cnyes.com/news/id/6684348",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "AI、國防等需求支撐 中鋼董座：明年鋼市優於今年",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T18:33:51+08:00",
+      "fetched_at": "2026-12-11T08:30:12+08:00",
+      "url": "https://news.cnyes.com/news/id/6688559",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
     {
       "title": "美升息1碼、輝達交季報漲逾2%　台指期夜盤強彈千點",
       "source": "經濟日報",
