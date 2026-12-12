@@ -1,63 +1,59 @@
 {
-  "generated_at": "2026-12-11T08:30:01+08:00",
-  "sources_ok": 7,
-  "sources_failed": 0,
-  "errors": [],
+  "generated_at": "2026-12-12T08:30:00+08:00",
+  "sources_ok": 6,
+  "sources_failed": 1,
+  "errors": [
+    "margin: The read operation timed out"
+  ],
   "data": {
     "taiex": {
       "label": "加權指數",
-      "value": 38880.12,
+      "value": 36814.39,
       "source": "TWSE OpenAPI MI_INDEX",
-      "change": 246.83,
-      "change_pct": 0.64,
-      "date": "2026-12-10"
+      "change": -2065.73,
+      "change_pct": 5.31,
+      "date": "2026-12-11"
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7046.57,
+      "value": 7066.17,
       "source": "yfinance ^GSPC",
-      "change": -211.5,
-      "change_pct": -2.91
+      "change": 19.6,
+      "change_pct": 0.28
     },
     "nasdaq": {
       "label": "Nasdaq",
-      "value": 23334.34,
+      "value": 23587.96,
       "source": "yfinance ^IXIC",
-      "change": -729.04,
-      "change_pct": -3.03
+      "change": 253.62,
+      "change_pct": 1.09
     },
     "vix": {
       "label": "VIX 恐慌",
-      "value": 26.23,
+      "value": 23.25,
       "source": "yfinance ^VIX",
-      "change": 5.5,
-      "change_pct": 26.53
+      "change": -2.98,
+      "change_pct": -11.36
     },
     "nikkei": {
       "label": "日經 225",
-      "value": 57814.43,
+      "value": 59814.04,
       "source": "yfinance ^N225",
-      "change": -1540.56,
-      "change_pct": -2.6
+      "change": 459.05,
+      "change_pct": 0.77
     },
     "dxy": {
       "label": "美元指數",
-      "value": 105.7,
+      "value": 105.49,
       "source": "yfinance DX-Y.NYB",
-      "change": 1.05,
-      "change_pct": 1.0
+      "change": -0.18,
+      "change_pct": -0.17
     },
     "margin": {
       "label": "融資餘額",
-      "value": 5676.8,
-      "source": "TWSE MI_MARGN(MS)+ TPEx margin/balance(金額彙總)",
-      "change": 49.1,
-      "change_pct": 0.87,
-      "date": "2026-12-10",
-      "unit": "億元",
-      "streak": 1,
-      "percentile": 40,
-      "history_days": 252
+      "value": "N/A",
+      "error": "The read operation timed out",
+      "source": "TWSE MI_MARGN(MS)+ TPEx margin/balance(金額彙總)"
     }
   }
 }
