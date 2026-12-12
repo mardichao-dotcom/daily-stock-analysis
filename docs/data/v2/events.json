@@ -1,42 +1,18 @@
 {
-  "generated_at": "2026-12-11T19:00:25+08:00",
-  "data_through": "2026-12-11",
+  "generated_at": "2026-12-12T19:36:32+08:00",
+  "data_through": "2026-12-12",
   "conference_stale": false,
-  "conference_source_date": "2026-12-11",
+  "conference_source_date": "2026-12-12",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-11",
-  "macro_count": 4,
-  "conference_count": 9,
+  "dividend_source_date": "2026-12-12",
+  "macro_count": 5,
+  "conference_count": 7,
   "dividend_count": 2,
   "config_warnings": [
     "台灣 CPI config 已過期(最後 2026-12-07),請更新 tw_macro_dates.json",
     "台灣出口 config 已過期(最後 2026-12-08),請更新 tw_macro_dates.json"
   ],
   "events": [
-    {
-      "date": "2026-12-11",
-      "type": "conference",
-      "symbol": "TWSE:2465",
-      "name": "麗臺",
-      "title": "麗臺 法說會(101大樓一樓資訊展示中心(台北市信義路)",
-      "importance": "公司簡介與營運狀況說明",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "15:30",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
-    },
-    {
-      "date": "2026-12-11",
-      "type": "conference",
-      "symbol": "TWSE:2609",
-      "name": "陽明",
-      "title": "陽明 法說會(線上法說會)",
-      "importance": "本公司受邀參加由群益金鼎證券股份有限公司舉辦之線上法人說明會，說明本公司之營運概況、財務及業務相關資訊。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:00",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
-    },
     {
       "date": "2026-12-15",
       "type": "conference",
@@ -47,7 +23,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:50",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-15",
@@ -59,7 +35,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "13:30",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-15",
@@ -70,7 +46,7 @@
       "importance": "除息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-15",
@@ -80,7 +56,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 46",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-16",
@@ -92,7 +68,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-16",
@@ -104,7 +80,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "13:30",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-16",
@@ -114,7 +90,7 @@
       "importance": "期貨/選擇權結算,留意尾盤波動",
       "level": "medium",
       "source": "程式推算(每月第三個週三)",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-17",
@@ -126,7 +102,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-17",
@@ -136,7 +112,7 @@
       "importance": "台灣利率政策",
       "level": "medium_high",
       "source": "央行官方年度日程",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-18",
@@ -148,7 +124,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-22",
@@ -160,7 +136,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:10",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-23",
@@ -171,7 +147,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     },
     {
       "date": "2026-12-23",
@@ -181,7 +157,17 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 53",
-      "fetched_at": "2026-12-11T19:00:25+08:00"
+      "fetched_at": "2026-12-12T19:36:32+08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "macro",
+      "name": "美國 PCE / 個人收支",
+      "title": "美國 PCE / 個人收支 發布",
+      "importance": "medium",
+      "level": "medium",
+      "source": "FRED release_id 54",
+      "fetched_at": "2026-12-12T19:36:32+08:00"
     }
   ]
 }
