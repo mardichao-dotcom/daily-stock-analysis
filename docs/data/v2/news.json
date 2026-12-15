@@ -1,279 +1,214 @@
 {
-  "generated_at": "2026-12-14T08:37:13+08:00",
-  "sources": [],
-  "sources_failed": [
-    "中央社財經: <urlopen error [Errno 8] nodename nor servname provided, or ",
-    "經濟日報: <urlopen error [Errno 8] nodename nor servname provided, or ",
-    "鉅亨網: <urlopen error [Errno 8] nodename nor servname provided, or "
+  "generated_at": "2026-12-15T08:58:31+08:00",
+  "sources": [
+    "中央社財經",
+    "經濟日報",
+    "鉅亨網"
   ],
+  "sources_failed": [],
   "keyword_alert": null,
   "retained_days": 3,
-  "count": 26,
+  "count": 20,
   "items": [
     {
-      "title": "記憶體市場兩樣情 DRAM、NAND 不同調 AI 改寫產能供給成關鍵",
-      "source": "經濟日報",
-      "published_at": "2026-12-12T06:36:28+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://money.udn.com/money/story/5612/9935600",
-      "matched_keywords": [
-        "AI",
-        "記憶體"
-      ]
-    },
-    {
-      "title": "輝達海外 AI 設備只租不賣 台鏈「美國製造」戰略更重要了",
-      "source": "經濟日報",
-      "published_at": "2026-12-12T02:21:31+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://money.udn.com/money/story/5612/9935351",
-      "matched_keywords": [
-        "輝達",
-        "AI"
-      ]
-    },
-    {
-      "title": "台塑、富邦強強聯手 進軍 AI 基建 共同建設大型運算中心",
-      "source": "經濟日報",
-      "published_at": "2026-12-12T01:29:25+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://money.udn.com/money/story/5612/9935313",
+      "title": "甲骨文第3季營收展望優於預期　AI雲端需求撐腰",
+      "source": "中央社財經",
+      "published_at": "2026-12-15T08:45:17+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612150024.aspx",
       "matched_keywords": [
         "AI"
       ]
     },
     {
-      "title": "台積電2027年徵才招募面談會明年1月登場 開放跨區職缺面談",
+      "title": "搶攻AI商機　SK海力士擬赴日設首座晶圓廠",
+      "source": "中央社財經",
+      "published_at": "2026-12-15T08:24:06+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612150019.aspx",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "費半跌逾3%台積電ADR下挫　台股關注G20峰會觸及議題",
       "source": "經濟日報",
-      "published_at": "2026-12-11T23:31:55+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://money.udn.com/money/story/5612/9935408",
+      "published_at": "2026-12-15T08:12:32+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://money.udn.com/money/story/5612/9940381",
       "matched_keywords": [
         "台積電"
       ]
     },
     {
-      "title": "輝達股價跌破黃仁勳復職前價位　市場疑慮加深",
+      "title": "費半跌逾3%台積電ADR下挫　台股關注G20峰會觸及議題",
       "source": "中央社財經",
-      "published_at": "2026-12-11T23:13:38+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612110292.aspx",
+      "published_at": "2026-12-15T08:02:59+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612150016.aspx",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "AI熱潮及聯準會升息引發投資人疑慮　美股收盤挫跌",
+      "source": "中央社財經",
+      "published_at": "2026-12-15T06:36:47+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612150012.aspx",
+      "matched_keywords": [
+        "AI",
+        "升息"
+      ]
+    },
+    {
+      "title": "瞄準先進封裝、光電融合與半導體供應鏈合作契機 洪進揚率 TDUA 赴日交流",
+      "source": "經濟日報",
+      "published_at": "2026-12-15T06:33:53+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://money.udn.com/money/story/5612/9940320",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "輝達今年跌三成還沒完？分析師：失守124.5美元恐下探100美元",
+      "source": "鉅亨網",
+      "published_at": "2026-12-15T04:33:50+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6693486",
       "matched_keywords": [
         "輝達"
       ]
     },
     {
-      "title": "OECD：AI職場應用已提升生產力　窮國採用率低恐落後",
-      "source": "中央社財經",
-      "published_at": "2026-12-11T21:16:56+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://www.cna.com.tw/news/aopl/202612110276.aspx",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "台積電明年初啟動巡迴招募　開放跨區職缺面談",
+      "title": "2030年市占將狠甩對手！先進封裝戰 台積電大贏家",
       "source": "經濟日報",
-      "published_at": "2026-12-11T20:54:23+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://money.udn.com/money/story/5612/9935159",
+      "published_at": "2026-12-15T01:24:41+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://money.udn.com/money/story/5612/9940037",
       "matched_keywords": [
         "台積電"
       ]
     },
     {
-      "title": "台積電明年初啟動巡迴招募　開放跨區職缺面談",
-      "source": "中央社財經",
-      "published_at": "2026-12-11T20:41:36+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612110267.aspx",
-      "matched_keywords": [
-        "台積電"
-      ]
-    },
-    {
-      "title": "上櫃公司11月營收年增42%　半導體成長86%",
+      "title": "台積電先進封裝 台美兩地擴產",
       "source": "經濟日報",
-      "published_at": "2026-12-11T20:36:30+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://money.udn.com/money/story/5612/9935136",
-      "matched_keywords": [
-        "半導體"
-      ]
-    },
-    {
-      "title": "智慧創新算力中心預計2029年啟用 國科會：為台灣下階段AI發展奠定基礎",
-      "source": "鉅亨網",
-      "published_at": "2026-12-11T20:33:41+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6690982",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "「國家生意只讓你餓不著！」一家驗車中心如何讓台積電、鴻海都變客戶？",
-      "source": "經濟日報",
-      "published_at": "2026-12-11T20:33:31+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://money.udn.com/money/story/5612/9935131",
+      "published_at": "2026-12-15T01:21:24+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://money.udn.com/money/story/5612/9940078",
       "matched_keywords": [
         "台積電"
       ]
     },
     {
-      "title": "輝達的客戶不想只當客戶了！亞馬遜明年開賣AI晶片 兩大難關等著它",
-      "source": "經濟日報",
-      "published_at": "2026-12-11T20:30:45+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://money.udn.com/money/story/5612/9935126",
+      "title": "掩護性買權ETF再+1 統一投信總座：AI熱度降溫非消失 00428A雙引擎搶收益",
+      "source": "鉅亨網",
+      "published_at": "2026-12-14T20:38:02+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6693138",
       "matched_keywords": [
-        "輝達",
         "AI"
       ]
     },
     {
-      "title": "上櫃公司11月營收年增42%　半導體成長86%",
-      "source": "中央社財經",
-      "published_at": "2026-12-11T20:25:27+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612110263.aspx",
-      "matched_keywords": [
-        "半導體"
-      ]
-    },
-    {
-      "title": "三星德州廠人才外流　台積電擬設新廠可能加劇挖角大戰",
-      "source": "中央社財經",
-      "published_at": "2026-12-11T20:19:21+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612110260.aspx",
+      "title": "龍潭科學園區三期啟動 國科會今證實台積電進駐電力無虞",
+      "source": "鉅亨網",
+      "published_at": "2026-12-14T19:22:56+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6693128",
       "matched_keywords": [
         "台積電"
       ]
     },
     {
-      "title": "碳交所ETS試行平台啟動 2027將規劃台積電等19家企業試行拍賣",
+      "title": "〈滙豐經濟展望〉看好2027是固收回歸年 AI投資同步轉向中下游應用變現",
       "source": "鉅亨網",
-      "published_at": "2026-12-11T19:56:37+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6690983",
+      "published_at": "2026-12-14T19:12:02+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6693063",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "承啟回歸本業看2027年顯卡量縮價揚 新設AI部門瞄準地端AI",
+      "source": "鉅亨網",
+      "published_at": "2026-12-14T17:15:35+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6692900",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "假的！護盤台積電慘賠104億？臺銀火速澄清：揭分點籌碼真實來源",
+      "source": "鉅亨網",
+      "published_at": "2026-12-14T14:55:48+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6666698",
       "matched_keywords": [
         "台積電"
       ]
     },
     {
-      "title": "〈麗臺法說〉前11月營收、獲利雙破歷年新高 明年衝刺自有AI方案與海外SI布局",
+      "title": "〈台股盤後〉台積電漲近2%撐盤 漲213點收37028點",
       "source": "鉅亨網",
-      "published_at": "2026-12-11T19:32:29+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6690985",
+      "published_at": "2026-12-14T14:25:11+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6692730",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "中信009828獲准追加募集 AI震盪不減布局信心、2027年看好ASIC需求",
+      "source": "鉅亨網",
+      "published_at": "2026-12-14T11:34:49+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6692575",
       "matched_keywords": [
         "AI"
       ]
     },
     {
-      "title": "泰國工業區投資創新高　工業局：輝達晶片禁令未影響",
-      "source": "中央社財經",
-      "published_at": "2026-12-11T19:01:37+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612110240.aspx",
+      "title": "三星打出下一張王牌！2027年進軍光引擎市場 挑戰台積電",
+      "source": "鉅亨網",
+      "published_at": "2026-12-14T11:00:08+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6692397",
       "matched_keywords": [
-        "輝達"
+        "台積電"
       ]
     },
     {
-      "title": "攸泰衛星應用營收倍增 深化邊緣AI技術拓新興應用",
+      "title": "〈焦點股〉達運光電AIoT與無人機雙引擎點火 跳空開高鎖漲停40元",
       "source": "鉅亨網",
-      "published_at": "2026-12-11T17:18:45+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6690846",
+      "published_at": "2026-12-14T10:12:26+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6692502",
       "matched_keywords": [
         "AI"
       ]
     },
     {
-      "title": "記憶體漲價推升頂規舊機殘值 11月二手機回收價排行vivo稱霸、華碩ROG電競機雙雙進榜",
+      "title": "席開近250桌！KPMG尾牙AI跨時空秀震撼開場 祭現金及全球雙人機票嗨翻全場",
       "source": "鉅亨網",
-      "published_at": "2026-12-11T16:50:05+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6690770",
-      "matched_keywords": [
-        "記憶體"
-      ]
-    },
-    {
-      "title": "達運光電看好非紅供應鏈帶旺台灣無人機產值 深化AIoT與軍民通用布局",
-      "source": "鉅亨網",
-      "published_at": "2026-12-11T16:17:23+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6688140",
+      "published_at": "2026-12-14T10:00:03+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6692273",
       "matched_keywords": [
         "AI"
       ]
     },
     {
-      "title": "台化、南亞攜手富邦斥資300億 合推AIDC建置估吸引上千億算力投資",
+      "title": "搶搭AI獲利爆發潮！這檔ETF一次掌握科技成長與金融收益雙引擎",
       "source": "鉅亨網",
-      "published_at": "2026-12-11T16:09:43+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6690738",
+      "published_at": "2026-12-14T08:00:03+08:00",
+      "fetched_at": "2026-12-15T08:58:31+08:00",
+      "url": "https://news.cnyes.com/news/id/6690719",
       "matched_keywords": [
         "AI"
-      ]
-    },
-    {
-      "title": "〈台北國際建材展〉環泥擴大產品陣容 新增代理AICA中空水泥板明年出貨",
-      "source": "鉅亨網",
-      "published_at": "2026-12-11T15:57:22+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6690688",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "大東電鎖定美國半導體及AIDC市場 拚明年海外營收比重達10%",
-      "source": "鉅亨網",
-      "published_at": "2026-12-11T12:49:10+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6684548",
-      "matched_keywords": [
-        "AI",
-        "半導體"
-      ]
-    },
-    {
-      "title": "聯準會1月升息機率衝上8成 態度更偏鷹 台積電又陷2000元保衛戰",
-      "source": "鉅亨網",
-      "published_at": "2026-12-11T11:27:44+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6690336",
-      "matched_keywords": [
-        "台積電",
-        "升息"
-      ]
-    },
-    {
-      "title": "台股崩跌逾2000點 近10檔千金股跌停 AI熱門股一片慘綠",
-      "source": "鉅亨網",
-      "published_at": "2026-12-11T09:52:36+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6690151",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "〈台股開盤〉AI投資疑慮及Fed升息陰影夾擊 台股早盤大跌逾1800點",
-      "source": "鉅亨網",
-      "published_at": "2026-12-11T09:38:00+08:00",
-      "fetched_at": "2026-12-12T08:30:37+08:00",
-      "url": "https://news.cnyes.com/news/id/6684488",
-      "matched_keywords": [
-        "AI",
-        "升息"
       ]
     }
   ]
