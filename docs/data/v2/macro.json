@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T08:34:39+08:00",
+  "generated_at": "2026-12-17T08:30:01+08:00",
   "sources_ok": 7,
   "sources_failed": 0,
   "errors": [],
   "data": {
     "taiex": {
       "label": "加權指數",
-      "value": 36102.06,
+      "value": 36866.52,
       "source": "TWSE OpenAPI MI_INDEX",
-      "change": -926.11,
-      "change_pct": 2.5,
-      "date": "2026-12-15"
+      "change": 764.46,
+      "change_pct": 2.12,
+      "date": "2026-12-16"
     },
     "sp500": {
       "label": "S&P 500",
@@ -21,41 +21,41 @@
     },
     "nasdaq": {
       "label": "Nasdaq",
-      "value": 23106.43,
+      "value": 23448.5,
       "source": "yfinance ^IXIC",
-      "change": -202.32,
-      "change_pct": -0.87
+      "change": 342.07,
+      "change_pct": 1.48
     },
     "vix": {
       "label": "VIX 恐慌",
-      "value": 25.4,
+      "value": 23.77,
       "source": "yfinance ^VIX",
-      "change": 0.79,
-      "change_pct": 3.21
+      "change": -1.63,
+      "change_pct": -6.42
     },
     "nikkei": {
       "label": "日經 225",
-      "value": 56842.16,
+      "value": 58760.09,
       "source": "yfinance ^N225",
-      "change": -1841.4,
-      "change_pct": -3.14
+      "change": 561.88,
+      "change_pct": 0.97
     },
     "dxy": {
       "label": "美元指數",
-      "value": 105.81,
+      "value": 106.59,
       "source": "yfinance DX-Y.NYB",
-      "change": -0.11,
-      "change_pct": -0.11
+      "change": 0.87,
+      "change_pct": 0.82
     },
     "margin": {
       "label": "融資餘額",
-      "value": 5466.4,
+      "value": 5475.6,
       "source": "TWSE MI_MARGN(MS)+ TPEx margin/balance(金額彙總)",
-      "change": -28.6,
-      "change_pct": -0.52,
-      "date": "2026-12-15",
+      "change": 9.2,
+      "change_pct": 0.17,
+      "date": "2026-12-16",
       "unit": "億元",
-      "streak": -2,
+      "streak": 1,
       "percentile": 36,
       "history_days": 252
     }
