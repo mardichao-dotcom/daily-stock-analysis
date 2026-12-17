@@ -1,97 +1,18 @@
 {
-  "generated_at": "2026-12-12T19:36:32+08:00",
-  "data_through": "2026-12-12",
+  "generated_at": "2026-12-17T19:00:16+08:00",
+  "data_through": "2026-12-17",
   "conference_stale": false,
-  "conference_source_date": "2026-12-12",
+  "conference_source_date": "2026-12-17",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-12",
-  "macro_count": 5,
-  "conference_count": 7,
-  "dividend_count": 2,
+  "dividend_source_date": "2026-12-17",
+  "macro_count": 3,
+  "conference_count": 4,
+  "dividend_count": 1,
   "config_warnings": [
     "台灣 CPI config 已過期(最後 2026-12-07),請更新 tw_macro_dates.json",
     "台灣出口 config 已過期(最後 2026-12-08),請更新 tw_macro_dates.json"
   ],
   "events": [
-    {
-      "date": "2026-12-15",
-      "type": "conference",
-      "symbol": "TWSE:6213",
-      "name": "聯茂",
-      "title": "聯茂 法說會(兆豐金證券總公司(台北市中正區忠孝東路二)",
-      "importance": "本公司將於2026/12/15參加兆豐金舉辦之\"2026Q4投資論壇\"，就本公司已公布之經營績效等相關資訊做說明。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:50",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
-    },
-    {
-      "date": "2026-12-15",
-      "type": "conference",
-      "symbol": "TPEX:8299",
-      "name": "群聯",
-      "title": "群聯 法說會(受邀參加Mega永豐證券安排之實體會議)",
-      "importance": "本公司受邀參加Mega永豐證券舉辦之投資論壇，說明營運績效等。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "13:30",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
-    },
-    {
-      "date": "2026-12-15",
-      "type": "dividend",
-      "symbol": "TPEX:8299",
-      "name": "群聯",
-      "title": "群聯 除息日",
-      "importance": "除息",
-      "level": "medium",
-      "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
-    },
-    {
-      "date": "2026-12-15",
-      "type": "macro",
-      "name": "美國 PPI",
-      "title": "美國 PPI 發布",
-      "importance": "medium",
-      "level": "medium",
-      "source": "FRED release_id 46",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
-    },
-    {
-      "date": "2026-12-16",
-      "type": "conference",
-      "symbol": "TWSE:1519",
-      "name": "華城",
-      "title": "華城 法說會(台北市大安區敦化南路二段201號B1( )",
-      "importance": "本公司受邀參加國票綜合證券辦理法人說明會，\n說明公司營運概況、財務及業務資訊。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:30",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
-    },
-    {
-      "date": "2026-12-16",
-      "type": "conference",
-      "symbol": "TWSE:6285",
-      "name": "啟碁",
-      "title": "啟碁 法說會(兆豐證券總公司大樓 (台北市中正區忠孝東)",
-      "importance": "本公司受兆豐證券邀請參加「兆豐證券4Q26投資論壇」，主要內容為公司營運概況",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "13:30",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
-    },
-    {
-      "date": "2026-12-16",
-      "type": "settlement",
-      "name": "台指期結算",
-      "title": "台指期(TX)月結算日",
-      "importance": "期貨/選擇權結算,留意尾盤波動",
-      "level": "medium",
-      "source": "程式推算(每月第三個週三)",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
-    },
     {
       "date": "2026-12-17",
       "type": "conference",
@@ -102,7 +23,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
+      "fetched_at": "2026-12-17T19:00:16+08:00"
     },
     {
       "date": "2026-12-17",
@@ -112,7 +33,7 @@
       "importance": "台灣利率政策",
       "level": "medium_high",
       "source": "央行官方年度日程",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
+      "fetched_at": "2026-12-17T19:00:16+08:00"
     },
     {
       "date": "2026-12-18",
@@ -124,7 +45,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
+      "fetched_at": "2026-12-17T19:00:16+08:00"
     },
     {
       "date": "2026-12-22",
@@ -136,7 +57,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:10",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
+      "fetched_at": "2026-12-17T19:00:16+08:00"
     },
     {
       "date": "2026-12-23",
@@ -147,7 +68,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
+      "fetched_at": "2026-12-17T19:00:16+08:00"
     },
     {
       "date": "2026-12-23",
@@ -157,7 +78,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 53",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
+      "fetched_at": "2026-12-17T19:00:16+08:00"
     },
     {
       "date": "2026-12-23",
@@ -167,7 +88,19 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 54",
-      "fetched_at": "2026-12-12T19:36:32+08:00"
+      "fetched_at": "2026-12-17T19:00:16+08:00"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "conference",
+      "symbol": "TWSE:2492",
+      "name": "華新科",
+      "title": "華新科 法說會(國泰證忠孝分公司\n(台北市大安區忠孝東)",
+      "importance": "本公司受邀參加國泰證券舉辦之法人說明會，說明本公司營運概況以及未來展望。",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:30",
+      "fetched_at": "2026-12-17T19:00:16+08:00"
     }
   ]
 }
