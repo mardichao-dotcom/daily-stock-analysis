@@ -1,40 +1,20 @@
 {
-  "generated_at": "2026-12-17T19:00:16+08:00",
-  "data_through": "2026-12-17",
+  "generated_at": "2026-12-18T19:00:33+08:00",
+  "data_through": "2026-12-18",
   "conference_stale": false,
-  "conference_source_date": "2026-12-17",
+  "conference_source_date": "2026-12-18",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-17",
-  "macro_count": 3,
-  "conference_count": 4,
+  "dividend_source_date": "2026-12-18",
+  "macro_count": 2,
+  "conference_count": 3,
   "dividend_count": 1,
   "config_warnings": [
+    "央行理監事會 config 已過期(最後 2026-12-17),請更新 cbc_dates.json 隔年日程",
     "台灣 CPI config 已過期(最後 2026-12-07),請更新 tw_macro_dates.json",
-    "台灣出口 config 已過期(最後 2026-12-08),請更新 tw_macro_dates.json"
+    "台灣出口 config 已過期(最後 2026-12-08),請更新 tw_macro_dates.json",
+    "假日表 tw_holidays.json 未涵蓋 2026~2027,月營收順延可能失準,請更新"
   ],
   "events": [
-    {
-      "date": "2026-12-17",
-      "type": "conference",
-      "symbol": "TWSE:6533",
-      "name": "晶心科",
-      "title": "晶心科 法說會(線上座談會)",
-      "importance": "本公司受邀參加第一金證券舉辦之線上座談會，說明本公司營運概況。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:00",
-      "fetched_at": "2026-12-17T19:00:16+08:00"
-    },
-    {
-      "date": "2026-12-17",
-      "type": "macro_tw",
-      "name": "央行理監事會",
-      "title": "中央銀行理監事會(Q4)——利率決議 + 記者會",
-      "importance": "台灣利率政策",
-      "level": "medium_high",
-      "source": "央行官方年度日程",
-      "fetched_at": "2026-12-17T19:00:16+08:00"
-    },
     {
       "date": "2026-12-18",
       "type": "conference",
@@ -45,7 +25,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-17T19:00:16+08:00"
+      "fetched_at": "2026-12-18T19:00:33+08:00"
     },
     {
       "date": "2026-12-22",
@@ -57,7 +37,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:10",
-      "fetched_at": "2026-12-17T19:00:16+08:00"
+      "fetched_at": "2026-12-18T19:00:33+08:00"
     },
     {
       "date": "2026-12-23",
@@ -68,7 +48,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-17T19:00:16+08:00"
+      "fetched_at": "2026-12-18T19:00:33+08:00"
     },
     {
       "date": "2026-12-23",
@@ -78,7 +58,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 53",
-      "fetched_at": "2026-12-17T19:00:16+08:00"
+      "fetched_at": "2026-12-18T19:00:33+08:00"
     },
     {
       "date": "2026-12-23",
@@ -88,7 +68,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 54",
-      "fetched_at": "2026-12-17T19:00:16+08:00"
+      "fetched_at": "2026-12-18T19:00:33+08:00"
     },
     {
       "date": "2026-12-28",
@@ -100,7 +80,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-12-17T19:00:16+08:00"
+      "fetched_at": "2026-12-18T19:00:33+08:00"
     }
   ]
 }
