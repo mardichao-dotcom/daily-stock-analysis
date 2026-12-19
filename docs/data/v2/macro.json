@@ -1,59 +1,63 @@
 {
-  "generated_at": "2026-12-18T08:30:05+08:00",
-  "sources_ok": 6,
-  "sources_failed": 1,
-  "errors": [
-    "margin: The read operation timed out"
-  ],
+  "generated_at": "2026-12-19T08:30:00+08:00",
+  "sources_ok": 7,
+  "sources_failed": 0,
+  "errors": [],
   "data": {
     "taiex": {
       "label": "加權指數",
-      "value": 38267.23,
+      "value": 38437.38,
       "source": "TWSE OpenAPI MI_INDEX",
-      "change": 1400.71,
-      "change_pct": 3.8,
-      "date": "2026-12-17"
+      "change": 170.15,
+      "change_pct": 0.44,
+      "date": "2026-12-18"
     },
     "sp500": {
       "label": "S&P 500",
-      "value": 7196.6,
+      "value": 7301.33,
       "source": "yfinance ^GSPC",
-      "change": 222.52,
-      "change_pct": 3.19
+      "change": 104.73,
+      "change_pct": 1.46
     },
     "nasdaq": {
       "label": "Nasdaq",
-      "value": 24420.18,
+      "value": 24888.18,
       "source": "yfinance ^IXIC",
-      "change": 971.68,
-      "change_pct": 4.14
+      "change": 468.0,
+      "change_pct": 1.92
     },
     "vix": {
       "label": "VIX 恐慌",
-      "value": 20.38,
+      "value": 17.39,
       "source": "yfinance ^VIX",
-      "change": -3.39,
-      "change_pct": -14.26
+      "change": -2.99,
+      "change_pct": -14.67
     },
     "nikkei": {
       "label": "日經 225",
-      "value": 60484.71,
+      "value": 59765.96,
       "source": "yfinance ^N225",
-      "change": 2451.6,
-      "change_pct": 4.22
+      "change": 1732.85,
+      "change_pct": 2.99
     },
     "dxy": {
       "label": "美元指數",
-      "value": 106.03,
+      "value": 106.44,
       "source": "yfinance DX-Y.NYB",
-      "change": -0.59,
-      "change_pct": -0.55
+      "change": 0.39,
+      "change_pct": 0.37
     },
     "margin": {
       "label": "融資餘額",
-      "value": "N/A",
-      "error": "The read operation timed out",
-      "source": "TWSE MI_MARGN(MS)+ TPEx margin/balance(金額彙總)"
+      "value": 5512.2,
+      "source": "TWSE MI_MARGN(MS)+ TPEx margin/balance(金額彙總)",
+      "change": 36.6,
+      "change_pct": 0.67,
+      "date": "2026-12-18",
+      "unit": "億元",
+      "streak": 2,
+      "percentile": 37,
+      "history_days": 252
     }
   }
 }
