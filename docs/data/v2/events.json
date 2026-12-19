@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T19:00:33+08:00",
-  "data_through": "2026-12-18",
+  "generated_at": "2026-12-19T19:00:14+08:00",
+  "data_through": "2026-12-19",
   "conference_stale": false,
-  "conference_source_date": "2026-12-18",
+  "conference_source_date": "2026-12-19",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-18",
+  "dividend_source_date": "2026-12-19",
   "macro_count": 2,
-  "conference_count": 3,
-  "dividend_count": 1,
+  "conference_count": 2,
+  "dividend_count": 2,
   "config_warnings": [
     "央行理監事會 config 已過期(最後 2026-12-17),請更新 cbc_dates.json 隔年日程",
     "台灣 CPI config 已過期(最後 2026-12-07),請更新 tw_macro_dates.json",
@@ -15,18 +15,6 @@
     "假日表 tw_holidays.json 未涵蓋 2026~2027,月營收順延可能失準,請更新"
   ],
   "events": [
-    {
-      "date": "2026-12-18",
-      "type": "conference",
-      "symbol": "TWSE:8033",
-      "name": "雷虎",
-      "title": "雷虎 法說會(線上法說會)",
-      "importance": "公司簡介及財務業務概況\n本公司下午2點00分召開中文線上法說會\n會議連結:\nhttps://thundertiger.m",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:00",
-      "fetched_at": "2026-12-18T19:00:33+08:00"
-    },
     {
       "date": "2026-12-22",
       "type": "conference",
@@ -37,7 +25,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:10",
-      "fetched_at": "2026-12-18T19:00:33+08:00"
+      "fetched_at": "2026-12-19T19:00:14+08:00"
     },
     {
       "date": "2026-12-23",
@@ -48,7 +36,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-18T19:00:33+08:00"
+      "fetched_at": "2026-12-19T19:00:14+08:00"
     },
     {
       "date": "2026-12-23",
@@ -58,7 +46,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 53",
-      "fetched_at": "2026-12-18T19:00:33+08:00"
+      "fetched_at": "2026-12-19T19:00:14+08:00"
     },
     {
       "date": "2026-12-23",
@@ -68,7 +56,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 54",
-      "fetched_at": "2026-12-18T19:00:33+08:00"
+      "fetched_at": "2026-12-19T19:00:14+08:00"
     },
     {
       "date": "2026-12-28",
@@ -80,7 +68,18 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-12-18T19:00:33+08:00"
+      "fetched_at": "2026-12-19T19:00:14+08:00"
+    },
+    {
+      "date": "2027-01-05",
+      "type": "dividend",
+      "symbol": "TWSE:2454",
+      "name": "聯發科",
+      "title": "聯發科 除息日",
+      "importance": "息",
+      "level": "medium",
+      "source": "TWSE/TPEx 除權除息預告表",
+      "fetched_at": "2026-12-19T19:00:14+08:00"
     }
   ]
 }
