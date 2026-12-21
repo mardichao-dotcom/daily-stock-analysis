@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:30:00+08:00",
+  "generated_at": "2026-12-21T08:30:00+08:00",
   "sources_ok": 7,
   "sources_failed": 0,
   "errors": [],
@@ -35,17 +35,17 @@
     },
     "nikkei": {
       "label": "日經 225",
-      "value": 59765.96,
+      "value": 61249.49,
       "source": "yfinance ^N225",
-      "change": 1732.85,
-      "change_pct": 2.99
+      "change": 767.14,
+      "change_pct": 1.27
     },
     "dxy": {
       "label": "美元指數",
-      "value": 106.44,
+      "value": 106.33,
       "source": "yfinance DX-Y.NYB",
-      "change": 0.39,
-      "change_pct": 0.37
+      "change": 0.04,
+      "change_pct": 0.03
     },
     "margin": {
       "label": "融資餘額",
