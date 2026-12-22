@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:30:19+08:00",
+  "generated_at": "2026-12-22T08:30:16+08:00",
   "sources": [
     "中央社財經",
     "經濟日報",
@@ -8,8 +8,209 @@
   "sources_failed": [],
   "keyword_alert": null,
   "retained_days": 3,
-  "count": 39,
+  "count": 31,
   "items": [
+    {
+      "title": "黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先",
+      "source": "中央社財經",
+      "published_at": "2026-12-22T04:43:45+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612220006.aspx",
+      "matched_keywords": [
+        "輝達",
+        "AI"
+      ]
+    },
+    {
+      "title": "OpenAI 籌錢難 算力擴張恐受阻 牽動鴻海、廣達等協力廠出貨",
+      "source": "經濟日報",
+      "published_at": "2026-12-22T03:59:52+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9954167",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "鴻海 CES 處女秀掀話題 AI、電動車應用聚焦",
+      "source": "經濟日報",
+      "published_at": "2026-12-22T03:48:18+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9954096",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "廣達 AI 伺服器事業大將 楊麒令下月退休 職缺將由趙茂贊接任",
+      "source": "經濟日報",
+      "published_at": "2026-12-22T03:25:37+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9954153",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "美擴大圍堵陸半導體業效應 成熟製程轉單台廠…進行式",
+      "source": "經濟日報",
+      "published_at": "2026-12-22T01:39:03+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9954238",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "台積電、三星、馬斯克德州大對決 合計2,740億美元投資各有盤算",
+      "source": "經濟日報",
+      "published_at": "2026-12-22T00:27:22+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/11162/9954313",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "路透：輝達面臨2份股東提案　要求降低罷免董事門檻揭露遊說金額",
+      "source": "中央社財經",
+      "published_at": "2026-12-21T23:21:21+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612210309.aspx",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "AI重心跨向能源！Anthropic火速入列納指 專家揭4大核心供應鏈被帶飛",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T21:15:00+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6700809",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "「智慧國家行動方案」斥資千億美元 國科會：拚10年建置至少2GW主權AI算力",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T20:43:59+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6700792",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "日本央行2027年升息面臨政治考驗　夏季後可能按兵不動",
+      "source": "中央社財經",
+      "published_at": "2026-12-21T20:41:11+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612210280.aspx",
+      "matched_keywords": [
+        "升息"
+      ]
+    },
+    {
+      "title": "景碩：續增資本支出　擴AI晶片ABF載板產能",
+      "source": "中央社財經",
+      "published_at": "2026-12-21T19:46:49+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612210270.aspx",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "誠美材、東典光電股分交換　布局半導體先進封裝材料",
+      "source": "中央社財經",
+      "published_at": "2026-12-21T19:23:40+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612210266.aspx",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "東典1股換3.9股攜手誠美材策略聯盟 強化韌性布局半導體封裝市場",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T18:23:36+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6700592",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "〈台幣〉外資回來了！狂掃台股472億點火台積電 台幣急升收33.032元",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T18:19:50+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6700588",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "〈立凱法說〉董座張聖時看AI與儲能未來5年訂單「非常好」 聯手日企進軍印度搶攻非紅商機",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T17:13:07+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6700535",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "〈國票金法說〉債券「汰舊換新」控管OCI風險迎戰升息 樂天銀法金大躍進",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T17:07:37+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6700497",
+      "matched_keywords": [
+        "升息"
+      ]
+    },
+    {
+      "title": "新應材攜手日本東麗在台成立合資公司 搶攻半導體聚醯亞胺材料商機",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T16:42:57+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6700479",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "雷笛克光學看旺明年車用與AI雙引擎 子公司群宏出貨伺服器產品橫跨H、B至Rubin世代",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T16:32:37+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6700476",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "鴻海首度前進CES 展出AI與電動車垂直整合技術",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T15:51:03+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6700406",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "台股機器人吸金！晶片含量逼近L3自駕車 PwC估半導體上看2.69兆美元",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T14:53:00+08:00",
+      "fetched_at": "2026-12-22T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6700349",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
     {
       "title": "〈台股盤前要聞〉緯創再砸逾223億元擴充AI與網通產品產能、華碩施崇棠：輝達伺服器租賃對台廠影響有限",
       "source": "鉅亨網",
@@ -118,288 +319,6 @@
       "published_at": "2026-12-19T19:22:48+08:00",
       "fetched_at": "2026-12-21T08:30:19+08:00",
       "url": "https://www.cna.com.tw/news/aopl/202612190164.aspx",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI前景疑慮緩解　美股連3天走揚",
-      "source": "中央社財經",
-      "published_at": "2026-12-19T06:28:00+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612190009.aspx",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "美光示警記憶體三陰影籠罩 台廠戒備",
-      "source": "經濟日報",
-      "published_at": "2026-12-19T02:58:53+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/5612/9949473",
-      "matched_keywords": [
-        "記憶體"
-      ]
-    },
-    {
-      "title": "記憶體罩陰影…南亞科沒在怕 加碼資本支出",
-      "source": "經濟日報",
-      "published_at": "2026-12-19T02:55:41+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/5612/9949488",
-      "matched_keywords": [
-        "記憶體"
-      ]
-    },
-    {
-      "title": "聯發科進擊 AI 投資美新創 並在台斥資20億擴增據點、購買設備",
-      "source": "經濟日報",
-      "published_at": "2026-12-19T02:24:53+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/11162/9949480",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "和大主導 大肚山 AI 無人載具聯盟成軍",
-      "source": "經濟日報",
-      "published_at": "2026-12-19T02:04:58+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/5612/9949555",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "科技大廠AI投資消息激勵　歐股隨全球股市回彈",
-      "source": "中央社財經",
-      "published_at": "2026-12-19T01:32:43+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612190003.aspx",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "日中韓半導體競爭升溫！台灣不能只靠台積電　完整產業鏈成關鍵",
-      "source": "經濟日報",
-      "published_at": "2026-12-19T00:10:50+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/5612/9947394",
-      "matched_keywords": [
-        "台積電",
-        "半導體"
-      ]
-    },
-    {
-      "title": "企業生日快樂／聯博投信導入AI 提升流程效率",
-      "source": "經濟日報",
-      "published_at": "2026-12-19T00:07:07+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/5612/9949288",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI資安商機全面引爆！全球支出年增近一倍 後量子密碼成新戰場",
-      "source": "經濟日報",
-      "published_at": "2026-12-18T23:15:44+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/5612/9944556",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI Agent、刷臉防詐、RWA齊發 台北金融科技展八大民營金控秀亮點",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T22:45:03+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698236",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "蕭美琴：AI新十大建設仰賴電機工程界 期盼持續投入維持高度競爭力",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T20:37:10+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698625",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "央行升息　國銀存款利率12/21起調整",
-      "source": "中央社財經",
-      "published_at": "2026-12-18T19:22:38+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612180298.aspx",
-      "matched_keywords": [
-        "升息"
-      ]
-    },
-    {
-      "title": "雷科明年半導體設備出貨續強 營收估增3成",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T18:49:24+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698453",
-      "matched_keywords": [
-        "半導體"
-      ]
-    },
-    {
-      "title": "德律看好明年良好成長　新產品、半導體和AI基建驅動",
-      "source": "中央社財經",
-      "published_at": "2026-12-18T18:29:12+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612180286.aspx",
-      "matched_keywords": [
-        "AI",
-        "半導體"
-      ]
-    },
-    {
-      "title": "緯創再擴大投資 斥資逾223億元同步擴充AI與網通產品產能",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T18:16:05+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698377",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "大大寬頻以每股成交價53.17元掛牌小漲收紅 啟動雙引擎攻AI商機",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T17:56:44+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698338",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "別讓AI Everywhere變Problem Everywhere！電支公會劉美玲倡金融業建構「供應鏈資安聯防」",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T17:50:45+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698332",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "〈台北金融科技展〉漏洞修補期從1年壓縮至1天 金融業「以AI對抗AI」全面升級防禦",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T17:33:02+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698317",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "華碩胡書賓重申遵守BIS合法合規 領軍逾300家台廠搶攻實體AI機器人商機",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T17:17:17+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698260",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "〈台幣〉升息半碼暫無顯著影響 升值1.5分收33.105元",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T16:58:52+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698237",
-      "matched_keywords": [
-        "升息"
-      ]
-    },
-    {
-      "title": "鴻海攜手樂天醫藥開發AI治療規劃軟體 推進頭頸癌光免疫療法精準化",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T16:14:51+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698121",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "升息半碼台股免驚？劉宗聖看後市「審慎樂觀」 2027年現金股利上看4.8兆元",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T14:44:31+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698044",
-      "matched_keywords": [
-        "升息"
-      ]
-    },
-    {
-      "title": "川普政府打起新算盤？美財長：可賣低階AI晶片給中國  賺取利潤研發更先進晶片",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T14:30:05+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6697990",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "〈台北金融科技展〉戴上AI眼鏡秒懂房產鑑價！臺企銀「未來列車」秀AI與數位金融應用",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T14:18:49+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698036",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "2026台北金融科技展  台新新光金攜子公司展現AI創新成果",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T11:49:39+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6697916",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "緯創林憲銘：資金取得與AI發展速度有落差 NeoCloud未來1至2年進入整頓期",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T10:40:32+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6697864",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "〈台北金融科技展〉直擊AI即時換臉！華南金攜4大子公司大秀Deepfake防偽與智慧理財",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T09:16:42+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6697721",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "【股市焦點】AI供應鏈獲利大洗牌！新光證券：南亞科、鴻海、廣達明年獲利關鍵看這件事",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T08:40:03+08:00",
-      "fetched_at": "2026-12-19T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6696703",
       "matched_keywords": [
         "AI"
       ]
