@@ -1,15 +1,118 @@
 {
-  "generated_at": "2026-12-22T08:30:16+08:00",
+  "generated_at": "2026-12-23T08:30:22+08:00",
   "sources": [
     "中央社財經",
-    "經濟日報",
-    "鉅亨網"
+    "經濟日報"
   ],
-  "sources_failed": [],
+  "sources_failed": [
+    "鉅亨網: not well-formed (invalid token): line 176, column 53"
+  ],
   "keyword_alert": null,
   "retained_days": 3,
-  "count": 31,
+  "count": 39,
   "items": [
+    {
+      "title": "台積電ADR挫3%台指期夜盤跌334點　台股關注AI權值股",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T08:00:26+08:00",
+      "fetched_at": "2026-12-23T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/5612/9956828",
+      "matched_keywords": [
+        "台積電",
+        "AI"
+      ]
+    },
+    {
+      "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
+      "source": "中央社財經",
+      "published_at": "2026-12-23T03:31:39+08:00",
+      "fetched_at": "2026-12-23T08:30:22+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612230005.aspx",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "台化攻半導體材料大突破 碳化矽晶圓已達功率晶片規格",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T02:20:25+08:00",
+      "fetched_at": "2026-12-23T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/5612/9956468",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "OpenAI 最強機器人代理模型 GPT-Ada 問世 鴻海、廣達、緯創可望受惠",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T02:17:11+08:00",
+      "fetched_at": "2026-12-23T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/5612/9956471",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "亞馬遜首度宣布連接外部 AI 代理服務",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T02:15:10+08:00",
+      "fetched_at": "2026-12-23T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/5612/9956481",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "鴻海助日打造 AI 伺服器鏈 夏普會長黃清苑表示將參與國產化計畫",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T02:14:28+08:00",
+      "fetched_at": "2026-12-23T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/5612/9956475",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "黃仁勳發年終員工信 輝達2027要從地球一路延伸到太空",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T01:36:37+08:00",
+      "fetched_at": "2026-12-23T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/11162/9956572",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "輝達攻太空 AI 太陽能廠嗨 元晶、聯合再生、茂迪沾光",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T01:34:42+08:00",
+      "fetched_at": "2026-12-23T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/11162/9956548",
+      "matched_keywords": [
+        "輝達",
+        "AI"
+      ]
+    },
+    {
+      "title": "三井插旗智慧物流 落腳桃園 明年動工 搶攻半導體、電商等需求",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T01:28:21+08:00",
+      "fetched_at": "2026-12-23T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/10871/9956532",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "晶片出口管制法案衝擊AI類股　美股開低",
+      "source": "中央社財經",
+      "published_at": "2026-12-22T22:49:05+08:00",
+      "fetched_at": "2026-12-23T08:30:22+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612220316.aspx",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
     {
       "title": "黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先",
       "source": "中央社財經",
@@ -299,26 +402,6 @@
       "published_at": "2026-12-20T10:09:26+08:00",
       "fetched_at": "2026-12-21T08:30:19+08:00",
       "url": "https://www.cna.com.tw/news/ahel/202612200020.aspx",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "代理式AI引爆上行流量飆升 台網通廠啟碁、中磊、智易大咬北美電信與雲端商機",
-      "source": "鉅亨網",
-      "published_at": "2026-12-20T08:30:09+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6698723",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "AI衝擊年輕世代就業市場　全球初階白領職缺縮減",
-      "source": "中央社財經",
-      "published_at": "2026-12-19T19:22:48+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://www.cna.com.tw/news/aopl/202612190164.aspx",
       "matched_keywords": [
         "AI"
       ]
