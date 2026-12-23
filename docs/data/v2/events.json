@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T19:00:36+08:00",
-  "data_through": "2026-12-22",
+  "generated_at": "2026-12-23T19:00:14+08:00",
+  "data_through": "2026-12-23",
   "conference_stale": false,
-  "conference_source_date": "2026-12-22",
+  "conference_source_date": "2026-12-23",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-22",
+  "dividend_source_date": "2026-12-23",
   "macro_count": 2,
   "conference_count": 4,
   "dividend_count": 2,
@@ -16,30 +16,6 @@
   ],
   "events": [
     {
-      "date": "2026-12-22",
-      "type": "conference",
-      "symbol": "TWSE:2395",
-      "name": "研華",
-      "title": "研華 法說會(玉山銀行第二總部17樓(台北市敦化北路3)",
-      "importance": "本公司將受邀參加玉山證券辦理之2027投資展望會，會中就本公司115年第三季之財務數字、經營績效等資訊做相關說明。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "15:10",
-      "fetched_at": "2026-12-22T19:00:36+08:00"
-    },
-    {
-      "date": "2026-12-22",
-      "type": "conference",
-      "symbol": "TPEX:5274",
-      "name": "信驊",
-      "title": "信驊 法說會(線上法說會)",
-      "importance": "受邀參加JP Morgan舉辦之線上法人說明會，說明本公司營運概況。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "09:30",
-      "fetched_at": "2026-12-22T19:00:36+08:00"
-    },
-    {
       "date": "2026-12-23",
       "type": "conference",
       "symbol": "TWSE:2367",
@@ -49,7 +25,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-22T19:00:36+08:00"
+      "fetched_at": "2026-12-23T19:00:14+08:00"
     },
     {
       "date": "2026-12-23",
@@ -60,7 +36,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-22T19:00:36+08:00"
+      "fetched_at": "2026-12-23T19:00:14+08:00"
     },
     {
       "date": "2026-12-23",
@@ -70,7 +46,7 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 53",
-      "fetched_at": "2026-12-22T19:00:36+08:00"
+      "fetched_at": "2026-12-23T19:00:14+08:00"
     },
     {
       "date": "2026-12-23",
@@ -80,7 +56,31 @@
       "importance": "medium",
       "level": "medium",
       "source": "FRED release_id 54",
-      "fetched_at": "2026-12-22T19:00:36+08:00"
+      "fetched_at": "2026-12-23T19:00:14+08:00"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "conference",
+      "symbol": "TWSE:3015",
+      "name": "全漢",
+      "title": "全漢 法說會(線上法說會)",
+      "importance": "公司受邀參加國泰證券所舉辦之線上法說會，會中介紹本公司115年第3季之營運與未來展望",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:00",
+      "fetched_at": "2026-12-23T19:00:14+08:00"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "conference",
+      "symbol": "TWSE:3715",
+      "name": "定穎投控",
+      "title": "定穎投控 法說會(富邦金融中心(台北市大安區仁愛路四段16)",
+      "importance": "本公司受邀參加富邦證券舉辦之法人座談會",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:00",
+      "fetched_at": "2026-12-23T19:00:14+08:00"
     },
     {
       "date": "2026-12-28",
@@ -92,7 +92,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-12-22T19:00:36+08:00"
+      "fetched_at": "2026-12-23T19:00:14+08:00"
     },
     {
       "date": "2027-01-05",
@@ -103,7 +103,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-22T19:00:36+08:00"
+      "fetched_at": "2026-12-23T19:00:14+08:00"
     }
   ]
 }
