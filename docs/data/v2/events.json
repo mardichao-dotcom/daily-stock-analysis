@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T19:00:14+08:00",
-  "data_through": "2026-12-23",
+  "generated_at": "2026-12-24T19:00:54+08:00",
+  "data_through": "2026-12-24",
   "conference_stale": false,
-  "conference_source_date": "2026-12-23",
+  "conference_source_date": "2026-12-24",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-23",
-  "macro_count": 2,
+  "dividend_source_date": "2026-12-24",
+  "macro_count": 0,
   "conference_count": 4,
-  "dividend_count": 2,
+  "dividend_count": 1,
   "config_warnings": [
     "央行理監事會 config 已過期(最後 2026-12-17),請更新 cbc_dates.json 隔年日程",
     "台灣 CPI config 已過期(最後 2026-12-07),請更新 tw_macro_dates.json",
@@ -15,49 +15,6 @@
     "假日表 tw_holidays.json 未涵蓋 2026~2027,月營收順延可能失準,請更新"
   ],
   "events": [
-    {
-      "date": "2026-12-23",
-      "type": "conference",
-      "symbol": "TWSE:2367",
-      "name": "燿華",
-      "title": "燿華 法說會(Webex線上會議)",
-      "importance": "本公司受邀參加凱基證券舉辦之線上法人說明會，說明本公司營運概況。\n報名請洽凱基證券法人服務組，Email: sylvia",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:00",
-      "fetched_at": "2026-12-23T19:00:14+08:00"
-    },
-    {
-      "date": "2026-12-23",
-      "type": "dividend",
-      "symbol": "TWSE:2474",
-      "name": "可成",
-      "title": "可成 除息日",
-      "importance": "息",
-      "level": "medium",
-      "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-23T19:00:14+08:00"
-    },
-    {
-      "date": "2026-12-23",
-      "type": "macro",
-      "name": "美國 GDP",
-      "title": "美國 GDP 發布",
-      "importance": "medium",
-      "level": "medium",
-      "source": "FRED release_id 53",
-      "fetched_at": "2026-12-23T19:00:14+08:00"
-    },
-    {
-      "date": "2026-12-23",
-      "type": "macro",
-      "name": "美國 PCE / 個人收支",
-      "title": "美國 PCE / 個人收支 發布",
-      "importance": "medium",
-      "level": "medium",
-      "source": "FRED release_id 54",
-      "fetched_at": "2026-12-23T19:00:14+08:00"
-    },
     {
       "date": "2026-12-24",
       "type": "conference",
@@ -68,7 +25,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-23T19:00:14+08:00"
+      "fetched_at": "2026-12-24T19:00:54+08:00"
     },
     {
       "date": "2026-12-24",
@@ -80,7 +37,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-23T19:00:14+08:00"
+      "fetched_at": "2026-12-24T19:00:54+08:00"
     },
     {
       "date": "2026-12-28",
@@ -92,7 +49,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-12-23T19:00:14+08:00"
+      "fetched_at": "2026-12-24T19:00:54+08:00"
     },
     {
       "date": "2027-01-05",
@@ -103,7 +60,19 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-23T19:00:14+08:00"
+      "fetched_at": "2026-12-24T19:00:54+08:00"
+    },
+    {
+      "date": "2027-01-14",
+      "type": "conference",
+      "symbol": "TWSE:2330",
+      "name": "台積電",
+      "title": "台積電 法說會(台北文華東方酒店B2 文華廳 (台北市松)",
+      "importance": "(1)公布本公司2026年第4季財務報告及2027年第1季業績展望。(2)參加方式：請參見https://investo",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "14:00",
+      "fetched_at": "2026-12-24T19:00:54+08:00"
     }
   ]
 }
