@@ -1,16 +1,239 @@
 {
-  "generated_at": "2026-12-23T08:30:22+08:00",
+  "generated_at": "2026-12-24T08:30:16+08:00",
   "sources": [
     "中央社財經",
-    "經濟日報"
+    "經濟日報",
+    "鉅亨網"
   ],
-  "sources_failed": [
-    "鉅亨網: not well-formed (invalid token): line 176, column 53"
-  ],
+  "sources_failed": [],
   "keyword_alert": null,
   "retained_days": 3,
-  "count": 39,
+  "count": 53,
   "items": [
+    {
+      "title": "輝達帶動晶片股走揚　美股收紅費半漲逾1.7%",
+      "source": "中央社財經",
+      "published_at": "2026-12-24T05:39:27+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612240014.aspx",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "美國 AI 電力危機升級 台鏈華城、士電、亞力救援",
+      "source": "經濟日報",
+      "published_at": "2026-12-24T03:54:39+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9959176",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "墨國拚減免關稅 打台灣 AI 伺服器供應鏈主意 牽動廣達、鴻海等後市",
+      "source": "經濟日報",
+      "published_at": "2026-12-24T03:19:05+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9959016",
+      "matched_keywords": [
+        "AI",
+        "關稅"
+      ]
+    },
+    {
+      "title": "美最大電網公司 PJM 示警缺電 拖累 AI 基建牽動台鏈出貨",
+      "source": "經濟日報",
+      "published_at": "2026-12-24T02:51:59+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9958956",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "美衝 AI 基建 台重電大廠戰略地位提升",
+      "source": "經濟日報",
+      "published_at": "2026-12-24T02:49:10+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9958966",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "輝達 AI 晶片違規轉運問題延燒 美方追查盯上技嘉、華碩",
+      "source": "經濟日報",
+      "published_at": "2026-12-24T02:48:28+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9959028",
+      "matched_keywords": [
+        "輝達",
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 帶動商務差旅及高科技貨運需求 長榮航明年營運備受關注",
+      "source": "經濟日報",
+      "published_at": "2026-12-24T02:12:20+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/10871/9958928",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "集邦看淡市況 明、後年全球 AI 伺服器出貨再度下修",
+      "source": "經濟日報",
+      "published_at": "2026-12-24T01:32:01+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9959031",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "美通膨升溫增添升息疑慮　歐股仍收高",
+      "source": "中央社財經",
+      "published_at": "2026-12-24T01:31:06+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612240006.aspx",
+      "matched_keywords": [
+        "升息"
+      ]
+    },
+    {
+      "title": "美加大晶片管制打亂紅鏈擴產腳步 記憶體台廠景氣陰霾消退",
+      "source": "經濟日報",
+      "published_at": "2026-12-24T01:30:05+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9959036",
+      "matched_keywords": [
+        "記憶體"
+      ]
+    },
+    {
+      "title": "紐時：SpaceX明年預計採購2500億美元輝達晶片",
+      "source": "中央社財經",
+      "published_at": "2026-12-24T00:48:03+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612240005.aspx",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "美國部分地區明年夏季恐因 AI 太耗電而停電 引爆重電商機 大同受惠大",
+      "source": "經濟日報",
+      "published_at": "2026-12-24T00:46:10+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9959133",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI熱潮帶旺半導體設備商　美對中管制恐衝擊營收",
+      "source": "中央社財經",
+      "published_at": "2026-12-24T00:12:58+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612240003.aspx",
+      "matched_keywords": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "貿協示警 AI 投資三大風險 工程三雄手握1,691億現金最強",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T23:35:10+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9959054",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "不只教學生用AI！雲科大校長揭布局 3年內成立機器人系",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T23:15:43+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9958977",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "輝達晶片違規轉運調查延燒！技嘉、華碩AI伺服器為何被美國盯上？",
+      "source": "經濟日報",
+      "published_at": "2026-12-23T22:56:19+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://money.udn.com/money/story/5612/9958912",
+      "matched_keywords": [
+        "輝達",
+        "AI"
+      ]
+    },
+    {
+      "title": "美國11月PCE年增率3.8%高於預期　為聯準會添升息壓力",
+      "source": "中央社財經",
+      "published_at": "2026-12-23T22:14:18+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202612230354.aspx",
+      "matched_keywords": [
+        "升息"
+      ]
+    },
+    {
+      "title": "大盤急殺免驚？法人揭密：2027台股企業獲利衝3成給底氣、AI股反彈關鍵在ASIC",
+      "source": "鉅亨網",
+      "published_at": "2026-12-23T21:50:09+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6703152",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "數發部算力奧援InsurLLM！彭金隆：金融AI打團體戰 「能跑就不要用走的」",
+      "source": "鉅亨網",
+      "published_at": "2026-12-23T18:38:21+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6702904",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "訊聯三大動能助攻營運 推AI多癌別早篩搶攻精準健康商機",
+      "source": "鉅亨網",
+      "published_at": "2026-12-23T17:54:19+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6702864",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "鼎元卡位AI光通訊明後年營運續揚 光感測元件占比將逼近60%",
+      "source": "鉅亨網",
+      "published_at": "2026-12-23T17:15:56+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6702782",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "出口暴衝47.4%！台美ART+MOU助攻 葉俊顯證實「AI紅利」外溢電機與化學品",
+      "source": "鉅亨網",
+      "published_at": "2026-12-23T15:23:32+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6702622",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
     {
       "title": "台積電ADR挫3%台指期夜盤跌334點　台股關注AI權值股",
       "source": "經濟日報",
@@ -20,6 +243,16 @@
       "matched_keywords": [
         "台積電",
         "AI"
+      ]
+    },
+    {
+      "title": "〈台股盤前要聞〉台灣11月失業率3.31%連三降、外資轉賣158億元並砍台積電",
+      "source": "鉅亨網",
+      "published_at": "2026-12-23T05:10:03+08:00",
+      "fetched_at": "2026-12-24T08:30:16+08:00",
+      "url": "https://news.cnyes.com/news/id/6701855",
+      "matched_keywords": [
+        "台積電"
       ]
     },
     {
@@ -312,98 +545,6 @@
       "url": "https://news.cnyes.com/news/id/6700349",
       "matched_keywords": [
         "半導體"
-      ]
-    },
-    {
-      "title": "〈台股盤前要聞〉緯創再砸逾223億元擴充AI與網通產品產能、華碩施崇棠：輝達伺服器租賃對台廠影響有限",
-      "source": "鉅亨網",
-      "published_at": "2026-12-21T05:10:04+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://news.cnyes.com/news/id/6699826",
-      "matched_keywords": [
-        "輝達",
-        "AI"
-      ]
-    },
-    {
-      "title": "英特爾擴大釋單台積電 Nova Lake 運算模組將採2奈米製程代工",
-      "source": "經濟日報",
-      "published_at": "2026-12-21T02:21:40+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/5612/9952089",
-      "matched_keywords": [
-        "台積電"
-      ]
-    },
-    {
-      "title": "快閃記憶體價跳水 華強北部分現貨跌回一年多前水準 不利旺宏、群聯等",
-      "source": "經濟日報",
-      "published_at": "2026-12-21T02:03:55+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/5612/9952114",
-      "matched_keywords": [
-        "記憶體"
-      ]
-    },
-    {
-      "title": "華碩董事長施崇棠信心足 明年 AI 伺服器營收拚增三位數",
-      "source": "經濟日報",
-      "published_at": "2026-12-21T02:00:25+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/5612/9952122",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "Meta AI 眼鏡進化！串聯 Muse 增添多元性 台積電、宏達電等熱度看俏",
-      "source": "經濟日報",
-      "published_at": "2026-12-21T01:12:28+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/11162/9952034",
-      "matched_keywords": [
-        "台積電",
-        "AI"
-      ]
-    },
-    {
-      "title": "全球 AI 眼鏡2027年出貨看增五成 科技巨頭加速卡位",
-      "source": "經濟日報",
-      "published_at": "2026-12-21T01:08:08+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/11162/9952047",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "記憶體市況雜音未除 南亞科敢砸3,028億元 背後的三大底氣？",
-      "source": "經濟日報",
-      "published_at": "2026-12-20T23:33:39+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://money.udn.com/money/story/11162/9952155",
-      "matched_keywords": [
-        "記憶體"
-      ]
-    },
-    {
-      "title": "金融時報：OpenAI信用度面臨考驗　放款機構提更嚴苛條件",
-      "source": "中央社財經",
-      "published_at": "2026-12-20T21:38:26+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://www.cna.com.tw/news/aopl/202612200154.aspx",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "當資金湧向AI  台灣青年靠食品、美妝登富比世榜單",
-      "source": "中央社財經",
-      "published_at": "2026-12-20T10:09:26+08:00",
-      "fetched_at": "2026-12-21T08:30:19+08:00",
-      "url": "https://www.cna.com.tw/news/ahel/202612200020.aspx",
-      "matched_keywords": [
-        "AI"
       ]
     }
   ]
