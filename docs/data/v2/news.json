@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:30:22+08:00",
+  "generated_at": "2026-12-26T08:30:19+08:00",
   "sources": [
     "中央社財經",
     "經濟日報",
@@ -8,8 +8,138 @@
   "sources_failed": [],
   "keyword_alert": null,
   "retained_days": 3,
-  "count": 48,
+  "count": 50,
   "items": [
+    {
+      "title": "台灣大長期營收挑戰兆元 整合精誠、串聯台日資源 搶攻 AI 大商機",
+      "source": "經濟日報",
+      "published_at": "2026-12-26T01:18:09+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://money.udn.com/money/story/5612/9962833",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "網通廠前進 CES 啓碁、智易等精銳盡出 搶 AI 訂單",
+      "source": "經濟日報",
+      "published_at": "2026-12-26T01:12:52+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://money.udn.com/money/story/5612/9962838",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "特化業拚研發 搶進半導體材料鏈",
+      "source": "經濟日報",
+      "published_at": "2026-12-26T00:09:32+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://money.udn.com/money/story/5612/9962785",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "企業生日快樂／崇舜 Team Taiwan精神 合作取勝",
+      "source": "經濟日報",
+      "published_at": "2026-12-26T00:02:09+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://money.udn.com/money/story/5612/9962692",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
+      "source": "鉅亨網",
+      "published_at": "2026-12-25T21:35:20+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://news.cnyes.com/news/id/6705051",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "龔明鑫：不擔心AI短期風雨　有廠商預定2030年後土地",
+      "source": "經濟日報",
+      "published_at": "2026-12-25T19:45:54+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://money.udn.com/money/story/5612/9962652",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "龔明鑫：不擔心AI短期風雨　有廠商預定2030年後土地",
+      "source": "中央社財經",
+      "published_at": "2026-12-25T19:35:34+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612250222.aspx",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "從記憶體大亨到吃喝玩樂 陳立白跨界投資版圖再下一城",
+      "source": "經濟日報",
+      "published_at": "2026-12-25T17:59:18+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://money.udn.com/money/story/5612/9962568",
+      "matched_keywords": [
+        "記憶體"
+      ]
+    },
+    {
+      "title": "美國AI晶片管制恐成反向七傷拳 威剛董座陳立白：加速中國科技自主",
+      "source": "經濟日報",
+      "published_at": "2026-12-25T17:22:23+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://money.udn.com/money/story/5612/9962517",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "分析：美晶片管制對台積電影響有限　留意台廠客戶結構",
+      "source": "中央社財經",
+      "published_at": "2026-12-25T10:33:43+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612250032.aspx",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "〈熱門股〉神準搶攻地端AI訂單看到2027年底 谷底反彈周漲21.2%",
+      "source": "鉅亨網",
+      "published_at": "2026-12-25T09:00:32+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://news.cnyes.com/news/id/6704488",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "從工作痛點找解方　國泰金辦集團首屆AI黑客松吸185隊競逐",
+      "source": "中央社財經",
+      "published_at": "2026-12-25T08:37:07+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612250016.aspx",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "視AI算力為新能源　國泰金聯手OpenAI搶攻法金商機",
+      "source": "中央社財經",
+      "published_at": "2026-12-25T08:37:05+08:00",
+      "fetched_at": "2026-12-26T08:30:19+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202612250015.aspx",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
     {
       "title": "德州半導體人才爭奪戰 白熱化",
       "source": "經濟日報",
@@ -381,118 +511,6 @@
       "published_at": "2026-12-23T15:23:32+08:00",
       "fetched_at": "2026-12-24T08:30:16+08:00",
       "url": "https://news.cnyes.com/news/id/6702622",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "台積電ADR挫3%台指期夜盤跌334點　台股關注AI權值股",
-      "source": "經濟日報",
-      "published_at": "2026-12-23T08:00:26+08:00",
-      "fetched_at": "2026-12-23T08:30:22+08:00",
-      "url": "https://money.udn.com/money/story/5612/9956828",
-      "matched_keywords": [
-        "台積電",
-        "AI"
-      ]
-    },
-    {
-      "title": "〈台股盤前要聞〉台灣11月失業率3.31%連三降、外資轉賣158億元並砍台積電",
-      "source": "鉅亨網",
-      "published_at": "2026-12-23T05:10:03+08:00",
-      "fetched_at": "2026-12-24T08:30:16+08:00",
-      "url": "https://news.cnyes.com/news/id/6701855",
-      "matched_keywords": [
-        "台積電"
-      ]
-    },
-    {
-      "title": "標普將輝達信評降1級至AA-展望負面　點名監督與治理缺失",
-      "source": "中央社財經",
-      "published_at": "2026-12-23T03:31:39+08:00",
-      "fetched_at": "2026-12-23T08:30:22+08:00",
-      "url": "https://www.cna.com.tw/news/aopl/202612230005.aspx",
-      "matched_keywords": [
-        "輝達"
-      ]
-    },
-    {
-      "title": "台化攻半導體材料大突破 碳化矽晶圓已達功率晶片規格",
-      "source": "經濟日報",
-      "published_at": "2026-12-23T02:20:25+08:00",
-      "fetched_at": "2026-12-23T08:30:22+08:00",
-      "url": "https://money.udn.com/money/story/5612/9956468",
-      "matched_keywords": [
-        "半導體"
-      ]
-    },
-    {
-      "title": "OpenAI 最強機器人代理模型 GPT-Ada 問世 鴻海、廣達、緯創可望受惠",
-      "source": "經濟日報",
-      "published_at": "2026-12-23T02:17:11+08:00",
-      "fetched_at": "2026-12-23T08:30:22+08:00",
-      "url": "https://money.udn.com/money/story/5612/9956471",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "亞馬遜首度宣布連接外部 AI 代理服務",
-      "source": "經濟日報",
-      "published_at": "2026-12-23T02:15:10+08:00",
-      "fetched_at": "2026-12-23T08:30:22+08:00",
-      "url": "https://money.udn.com/money/story/5612/9956481",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "鴻海助日打造 AI 伺服器鏈 夏普會長黃清苑表示將參與國產化計畫",
-      "source": "經濟日報",
-      "published_at": "2026-12-23T02:14:28+08:00",
-      "fetched_at": "2026-12-23T08:30:22+08:00",
-      "url": "https://money.udn.com/money/story/5612/9956475",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "黃仁勳發年終員工信 輝達2027要從地球一路延伸到太空",
-      "source": "經濟日報",
-      "published_at": "2026-12-23T01:36:37+08:00",
-      "fetched_at": "2026-12-23T08:30:22+08:00",
-      "url": "https://money.udn.com/money/story/11162/9956572",
-      "matched_keywords": [
-        "輝達"
-      ]
-    },
-    {
-      "title": "輝達攻太空 AI 太陽能廠嗨 元晶、聯合再生、茂迪沾光",
-      "source": "經濟日報",
-      "published_at": "2026-12-23T01:34:42+08:00",
-      "fetched_at": "2026-12-23T08:30:22+08:00",
-      "url": "https://money.udn.com/money/story/11162/9956548",
-      "matched_keywords": [
-        "輝達",
-        "AI"
-      ]
-    },
-    {
-      "title": "三井插旗智慧物流 落腳桃園 明年動工 搶攻半導體、電商等需求",
-      "source": "經濟日報",
-      "published_at": "2026-12-23T01:28:21+08:00",
-      "fetched_at": "2026-12-23T08:30:22+08:00",
-      "url": "https://money.udn.com/money/story/10871/9956532",
-      "matched_keywords": [
-        "半導體"
-      ]
-    },
-    {
-      "title": "晶片出口管制法案衝擊AI類股　美股開低",
-      "source": "中央社財經",
-      "published_at": "2026-12-22T22:49:05+08:00",
-      "fetched_at": "2026-12-23T08:30:22+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612220316.aspx",
       "matched_keywords": [
         "AI"
       ]
