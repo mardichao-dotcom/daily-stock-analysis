@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T19:00:54+08:00",
-  "data_through": "2026-12-24",
+  "generated_at": "2026-12-27T19:00:23+08:00",
+  "data_through": "2026-12-27",
   "conference_stale": false,
-  "conference_source_date": "2026-12-24",
+  "conference_source_date": "2026-12-27",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-24",
+  "dividend_source_date": "2026-12-27",
   "macro_count": 0,
-  "conference_count": 4,
+  "conference_count": 2,
   "dividend_count": 1,
   "config_warnings": [
     "央行理監事會 config 已過期(最後 2026-12-17),請更新 cbc_dates.json 隔年日程",
@@ -15,30 +15,6 @@
     "假日表 tw_holidays.json 未涵蓋 2026~2027,月營收順延可能失準,請更新"
   ],
   "events": [
-    {
-      "date": "2026-12-24",
-      "type": "conference",
-      "symbol": "TWSE:3015",
-      "name": "全漢",
-      "title": "全漢 法說會(線上法說會)",
-      "importance": "公司受邀參加國泰證券所舉辦之線上法說會，會中介紹本公司115年第3季之營運與未來展望",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:00",
-      "fetched_at": "2026-12-24T19:00:54+08:00"
-    },
-    {
-      "date": "2026-12-24",
-      "type": "conference",
-      "symbol": "TWSE:3715",
-      "name": "定穎投控",
-      "title": "定穎投控 法說會(富邦金融中心(台北市大安區仁愛路四段16)",
-      "importance": "本公司受邀參加富邦證券舉辦之法人座談會",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:00",
-      "fetched_at": "2026-12-24T19:00:54+08:00"
-    },
     {
       "date": "2026-12-28",
       "type": "conference",
@@ -49,7 +25,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-12-24T19:00:54+08:00"
+      "fetched_at": "2026-12-27T19:00:23+08:00"
     },
     {
       "date": "2027-01-05",
@@ -60,7 +36,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-24T19:00:54+08:00"
+      "fetched_at": "2026-12-27T19:00:23+08:00"
     },
     {
       "date": "2027-01-14",
@@ -72,7 +48,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-24T19:00:54+08:00"
+      "fetched_at": "2026-12-27T19:00:23+08:00"
     }
   ]
 }
