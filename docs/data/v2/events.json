@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T19:00:23+08:00",
-  "data_through": "2026-12-27",
+  "generated_at": "2026-12-29T19:45:42+08:00",
+  "data_through": "2026-12-29",
   "conference_stale": false,
-  "conference_source_date": "2026-12-27",
+  "conference_source_date": "2026-12-29",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-27",
-  "macro_count": 0,
-  "conference_count": 2,
+  "dividend_source_date": "2026-12-29",
+  "macro_count": 1,
+  "conference_count": 3,
   "dividend_count": 1,
   "config_warnings": [
     "央行理監事會 config 已過期(最後 2026-12-17),請更新 cbc_dates.json 隔年日程",
@@ -16,16 +16,16 @@
   ],
   "events": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-30",
       "type": "conference",
-      "symbol": "TWSE:2492",
-      "name": "華新科",
-      "title": "華新科 法說會(國泰證忠孝分公司\n(台北市大安區忠孝東)",
-      "importance": "本公司受邀參加國泰證券舉辦之法人說明會，說明本公司營運概況以及未來展望。",
+      "symbol": "TWSE:6449",
+      "name": "鈺邦",
+      "title": "鈺邦 法說會(福邦證券總公司(台北市忠孝西路一段6號7)",
+      "importance": "受邀參加福邦證券舉辦之法人說明會，就本公司已公開之財務業務資訊作說明。",
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:30",
-      "fetched_at": "2026-12-27T19:00:23+08:00"
+      "fetched_at": "2026-12-29T19:45:42+08:00"
     },
     {
       "date": "2027-01-05",
@@ -36,7 +36,29 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-27T19:00:23+08:00"
+      "fetched_at": "2026-12-29T19:45:42+08:00"
+    },
+    {
+      "date": "2027-01-11",
+      "type": "macro_tw",
+      "name": "台股月營收公布截止",
+      "title": "上市櫃全體月營收公布截止(每月 10 日前,遇假順延)",
+      "importance": "當月營收動能揭曉",
+      "level": "medium_high",
+      "source": "證交法/公司法 每月 10 日前",
+      "fetched_at": "2026-12-29T19:45:42+08:00"
+    },
+    {
+      "date": "2027-01-13",
+      "type": "conference",
+      "symbol": "TWSE:2408",
+      "name": "南亞科",
+      "title": "南亞科 法說會(線上法說會)",
+      "importance": "(1)2026年第4季營運狀況說明 (2)參加方式：請參見 https://www.nanya.com/tw/IR/13",
+      "level": "medium",
+      "source": "MOPS 法人說明會一覽表",
+      "time": "15:00",
+      "fetched_at": "2026-12-29T19:45:42+08:00"
     },
     {
       "date": "2027-01-14",
@@ -48,7 +70,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-27T19:00:23+08:00"
+      "fetched_at": "2026-12-29T19:45:42+08:00"
     }
   ]
 }
