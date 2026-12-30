@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T10:51:01+08:00",
-  "sources": [
-    "中央社財經",
-    "經濟日報",
-    "鉅亨網"
+  "generated_at": "2026-12-30T08:42:34+08:00",
+  "sources": [],
+  "sources_failed": [
+    "中央社財經: <urlopen error [Errno 8] nodename nor servname provided, or ",
+    "經濟日報: <urlopen error [Errno 8] nodename nor servname provided, or ",
+    "鉅亨網: <urlopen error [Errno 8] nodename nor servname provided, or "
   ],
-  "sources_failed": [],
   "keyword_alert": null,
   "retained_days": 3,
   "count": 24,
