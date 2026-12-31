@@ -1,58 +1,63 @@
 {
-  "generated_at": "2026-12-30T08:42:33+08:00",
-  "sources_ok": 0,
-  "sources_failed": 7,
-  "errors": [
-    "taiex: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-    "sp500: yfinance:'NoneType' object is not subscriptable / stooq:<urlopen error [Errno 8] nodename nor se",
-    "nasdaq: yfinance:'NoneType' object is not subscriptable / stooq:<urlopen error [Errno 8] nodename nor se",
-    "vix: yfinance:'NoneType' object is not subscriptable / stooq:<urlopen error [Errno 8] nodename nor se",
-    "nikkei: yfinance:'NoneType' object is not subscriptable / stooq:<urlopen error [Errno 8] nodename nor se",
-    "dxy: yfinance:'NoneType' object is not subscriptable",
-    "margin: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
-  ],
+  "generated_at": "2026-12-31T08:45:38+08:00",
+  "sources_ok": 7,
+  "sources_failed": 0,
+  "errors": [],
   "data": {
     "taiex": {
       "label": "加權指數",
-      "value": "N/A",
-      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-      "source": "TWSE OpenAPI MI_INDEX"
+      "value": 39075.91,
+      "source": "TWSE OpenAPI MI_INDEX",
+      "change": 301.47,
+      "change_pct": 0.78,
+      "date": "2026-12-30"
     },
     "sp500": {
       "label": "S&P 500",
-      "value": "N/A",
-      "error": "yfinance:'NoneType' object is not subscriptable / stooq:<urlopen error [Errno 8] nodename nor se",
-      "source": "yfinance+stooq"
+      "value": 7331.44,
+      "source": "yfinance ^GSPC",
+      "change": -61.96,
+      "change_pct": -0.84
     },
     "nasdaq": {
       "label": "Nasdaq",
-      "value": "N/A",
-      "error": "yfinance:'NoneType' object is not subscriptable / stooq:<urlopen error [Errno 8] nodename nor se",
-      "source": "yfinance+stooq"
+      "value": 24729.82,
+      "source": "yfinance ^IXIC",
+      "change": -206.51,
+      "change_pct": -0.83
     },
     "vix": {
       "label": "VIX 恐慌",
-      "value": "N/A",
-      "error": "yfinance:'NoneType' object is not subscriptable / stooq:<urlopen error [Errno 8] nodename nor se",
-      "source": "yfinance+stooq"
+      "value": 16.82,
+      "source": "yfinance ^VIX",
+      "change": 1.27,
+      "change_pct": 8.17
     },
     "nikkei": {
       "label": "日經 225",
-      "value": "N/A",
-      "error": "yfinance:'NoneType' object is not subscriptable / stooq:<urlopen error [Errno 8] nodename nor se",
-      "source": "yfinance+stooq"
+      "value": 60755.81,
+      "source": "yfinance ^N225",
+      "change": 808.54,
+      "change_pct": 1.35
     },
     "dxy": {
       "label": "美元指數",
-      "value": "N/A",
-      "error": "yfinance:'NoneType' object is not subscriptable",
-      "source": "yfinance DX-Y.NYB"
+      "value": 106.98,
+      "source": "yfinance DX-Y.NYB",
+      "change": 0.17,
+      "change_pct": 0.16
     },
     "margin": {
       "label": "融資餘額",
-      "value": "N/A",
-      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
-      "source": "TWSE MI_MARGN(MS)+ TPEx margin/balance(金額彙總)"
+      "value": 5537.0,
+      "source": "TWSE MI_MARGN(MS)+ TPEx margin/balance(金額彙總)",
+      "change": 47.0,
+      "change_pct": 0.86,
+      "date": "2026-12-30",
+      "unit": "億元",
+      "streak": 1,
+      "percentile": 36,
+      "history_days": 252
     }
   }
 }
