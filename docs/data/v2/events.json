@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T19:45:42+08:00",
-  "data_through": "2026-12-29",
+  "generated_at": "2026-12-31T19:53:18+08:00",
+  "data_through": "2026-12-31",
   "conference_stale": false,
-  "conference_source_date": "2026-12-29",
+  "conference_source_date": "2026-12-31",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-29",
+  "dividend_source_date": "2026-12-31",
   "macro_count": 1,
-  "conference_count": 3,
+  "conference_count": 2,
   "dividend_count": 1,
   "config_warnings": [
     "央行理監事會 config 已過期(最後 2026-12-17),請更新 cbc_dates.json 隔年日程",
@@ -16,18 +16,6 @@
   ],
   "events": [
     {
-      "date": "2026-12-30",
-      "type": "conference",
-      "symbol": "TWSE:6449",
-      "name": "鈺邦",
-      "title": "鈺邦 法說會(福邦證券總公司(台北市忠孝西路一段6號7)",
-      "importance": "受邀參加福邦證券舉辦之法人說明會，就本公司已公開之財務業務資訊作說明。",
-      "level": "medium",
-      "source": "MOPS 法人說明會一覽表",
-      "time": "14:30",
-      "fetched_at": "2026-12-29T19:45:42+08:00"
-    },
-    {
       "date": "2027-01-05",
       "type": "dividend",
       "symbol": "TWSE:2454",
@@ -36,7 +24,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-29T19:45:42+08:00"
+      "fetched_at": "2026-12-31T19:53:18+08:00"
     },
     {
       "date": "2027-01-11",
@@ -46,7 +34,7 @@
       "importance": "當月營收動能揭曉",
       "level": "medium_high",
       "source": "證交法/公司法 每月 10 日前",
-      "fetched_at": "2026-12-29T19:45:42+08:00"
+      "fetched_at": "2026-12-31T19:53:18+08:00"
     },
     {
       "date": "2027-01-13",
@@ -58,7 +46,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "15:00",
-      "fetched_at": "2026-12-29T19:45:42+08:00"
+      "fetched_at": "2026-12-31T19:53:18+08:00"
     },
     {
       "date": "2027-01-14",
@@ -70,7 +58,7 @@
       "level": "medium",
       "source": "MOPS 法人說明會一覽表",
       "time": "14:00",
-      "fetched_at": "2026-12-29T19:45:42+08:00"
+      "fetched_at": "2026-12-31T19:53:18+08:00"
     }
   ]
 }

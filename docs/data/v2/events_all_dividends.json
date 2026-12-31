@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:45:42+08:00",
+  "generated_at": "2026-12-31T19:53:18+08:00",
   "dividends": [
     {
       "code": "00400A",
@@ -58,24 +58,10 @@
       "market": "TWSE"
     },
     {
-      "code": "1707",
-      "name": "葡萄王",
-      "date": "2026-12-30",
-      "kind": "息",
-      "market": "TWSE"
-    },
-    {
       "code": "2025",
       "name": "千興",
       "date": "2027-01-19",
       "kind": "權",
-      "market": "TWSE"
-    },
-    {
-      "code": "2247",
-      "name": "汎德永業",
-      "date": "2026-12-30",
-      "kind": "息",
       "market": "TWSE"
     },
     {
@@ -100,13 +86,6 @@
       "market": "TWSE"
     },
     {
-      "code": "6831",
-      "name": "邁科",
-      "date": "2026-12-30",
-      "kind": "權",
-      "market": "TWSE"
-    },
-    {
       "code": "6885",
       "name": "全福生技",
       "date": "2026-12-31",
@@ -114,25 +93,11 @@
       "market": "TWSE"
     },
     {
-      "code": "7631",
-      "name": "聚賢研發-創",
-      "date": "2026-12-30",
+      "code": "6931",
+      "name": "青松健康",
+      "date": "2027-01-18",
       "kind": "息",
       "market": "TWSE"
-    },
-    {
-      "code": "4556",
-      "name": "旭然",
-      "date": "2026-12-29",
-      "kind": "除權",
-      "market": "TPEX"
-    },
-    {
-      "code": "6488",
-      "name": "環球晶",
-      "date": "2026-12-29",
-      "kind": "除息",
-      "market": "TPEX"
     },
     {
       "code": "6763",
