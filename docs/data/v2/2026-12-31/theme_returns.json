@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T20:36:03",
+  "generated_at": "2027-01-01T19:16:07",
   "rules": {
     "n_threshold": 3,
     "calculation": "equal_weight_average",
@@ -47,64 +47,6 @@
       ]
     },
     {
-      "tag": "AI電源",
-      "n": 8,
-      "n_traded": 8,
-      "n_excluded": 0,
-      "return_pct": 1.32,
-      "rankable": true,
-      "members": [
-        {
-          "code": "TWSE:2308",
-          "name": "台達電",
-          "return_pct": 2.29,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:1514",
-          "name": "亞力",
-          "return_pct": 1.65,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:6412",
-          "name": "群電",
-          "return_pct": 1.61,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2301",
-          "name": "光寶科",
-          "return_pct": 1.55,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2359",
-          "name": "所羅門",
-          "return_pct": 1.22,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:6862",
-          "name": "三集瑞-KY",
-          "return_pct": 1.2,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:3015",
-          "name": "全漢",
-          "return_pct": 1.0,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:6282",
-          "name": "康舒",
-          "return_pct": 0.0,
-          "excluded": false
-        }
-      ]
-    },
-    {
       "tag": "邊緣AI",
       "n": 4,
       "n_traded": 4,
@@ -139,23 +81,17 @@
       ]
     },
     {
-      "tag": "重電電網",
-      "n": 4,
-      "n_traded": 4,
+      "tag": "AI電源",
+      "n": 8,
+      "n_traded": 8,
       "n_excluded": 0,
-      "return_pct": 1.11,
+      "return_pct": 0.92,
       "rankable": true,
       "members": [
         {
-          "code": "TWSE:1513",
-          "name": "中興電",
-          "return_pct": 2.07,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:1503",
-          "name": "士電",
-          "return_pct": 1.97,
+          "code": "TWSE:2308",
+          "name": "台達電",
+          "return_pct": 2.29,
           "excluded": false
         },
         {
@@ -165,77 +101,39 @@
           "excluded": false
         },
         {
-          "code": "TWSE:1519",
-          "name": "華城",
-          "return_pct": -1.23,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "電網升級",
-      "n": 4,
-      "n_traded": 4,
-      "n_excluded": 0,
-      "return_pct": 1.11,
-      "rankable": true,
-      "members": [
-        {
-          "code": "TWSE:1513",
-          "name": "中興電",
-          "return_pct": 2.07,
+          "code": "TWSE:6412",
+          "name": "群電",
+          "return_pct": 1.61,
           "excluded": false
         },
         {
-          "code": "TWSE:1503",
-          "name": "士電",
-          "return_pct": 1.97,
+          "code": "TWSE:2359",
+          "name": "所羅門",
+          "return_pct": 1.22,
           "excluded": false
         },
         {
-          "code": "TWSE:1514",
-          "name": "亞力",
-          "return_pct": 1.65,
+          "code": "TWSE:6862",
+          "name": "三集瑞-KY",
+          "return_pct": 1.2,
           "excluded": false
         },
         {
-          "code": "TWSE:1519",
-          "name": "華城",
-          "return_pct": -1.23,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "台電供應鏈",
-      "n": 4,
-      "n_traded": 4,
-      "n_excluded": 0,
-      "return_pct": 1.11,
-      "rankable": true,
-      "members": [
-        {
-          "code": "TWSE:1513",
-          "name": "中興電",
-          "return_pct": 2.07,
+          "code": "TWSE:3015",
+          "name": "全漢",
+          "return_pct": 1.0,
           "excluded": false
         },
         {
-          "code": "TWSE:1503",
-          "name": "士電",
-          "return_pct": 1.97,
+          "code": "TWSE:6282",
+          "name": "康舒",
+          "return_pct": 0.0,
           "excluded": false
         },
         {
-          "code": "TWSE:1514",
-          "name": "亞力",
-          "return_pct": 1.65,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:1519",
-          "name": "華城",
-          "return_pct": -1.23,
+          "code": "TWSE:2301",
+          "name": "光寶科",
+          "return_pct": -1.58,
           "excluded": false
         }
       ]
@@ -451,11 +349,159 @@
       ]
     },
     {
+      "tag": "散熱",
+      "n": 6,
+      "n_traded": 6,
+      "n_excluded": 0,
+      "return_pct": 0.28,
+      "rankable": true,
+      "members": [
+        {
+          "code": "TWSE:3338",
+          "name": "泰碩",
+          "return_pct": 9.91,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2421",
+          "name": "建準",
+          "return_pct": 0.78,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:8996",
+          "name": "高力",
+          "return_pct": 0.0,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:3653",
+          "name": "健策",
+          "return_pct": -1.97,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:3017",
+          "name": "奇鋐",
+          "return_pct": -2.25,
+          "excluded": false
+        },
+        {
+          "code": "TPEX:3324",
+          "name": "雙鴻",
+          "return_pct": -4.79,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "重電電網",
+      "n": 4,
+      "n_traded": 4,
+      "n_excluded": 0,
+      "return_pct": 0.23,
+      "rankable": true,
+      "members": [
+        {
+          "code": "TWSE:1513",
+          "name": "中興電",
+          "return_pct": 2.07,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:1514",
+          "name": "亞力",
+          "return_pct": 1.65,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:1519",
+          "name": "華城",
+          "return_pct": -1.23,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:1503",
+          "name": "士電",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "電網升級",
+      "n": 4,
+      "n_traded": 4,
+      "n_excluded": 0,
+      "return_pct": 0.23,
+      "rankable": true,
+      "members": [
+        {
+          "code": "TWSE:1513",
+          "name": "中興電",
+          "return_pct": 2.07,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:1514",
+          "name": "亞力",
+          "return_pct": 1.65,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:1519",
+          "name": "華城",
+          "return_pct": -1.23,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:1503",
+          "name": "士電",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "台電供應鏈",
+      "n": 4,
+      "n_traded": 4,
+      "n_excluded": 0,
+      "return_pct": 0.23,
+      "rankable": true,
+      "members": [
+        {
+          "code": "TWSE:1513",
+          "name": "中興電",
+          "return_pct": 2.07,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:1514",
+          "name": "亞力",
+          "return_pct": 1.65,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:1519",
+          "name": "華城",
+          "return_pct": -1.23,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:1503",
+          "name": "士電",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
       "tag": "NVIDIA",
       "n": 18,
       "n_traded": 18,
       "n_excluded": 0,
-      "return_pct": 0.35,
+      "return_pct": 0.18,
       "rankable": true,
       "members": [
         {
@@ -474,12 +520,6 @@
           "code": "TWSE:2308",
           "name": "台達電",
           "return_pct": 2.29,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2301",
-          "name": "光寶科",
-          "return_pct": 1.55,
           "excluded": false
         },
         {
@@ -549,6 +589,12 @@
           "excluded": false
         },
         {
+          "code": "TWSE:2301",
+          "name": "光寶科",
+          "return_pct": -1.58,
+          "excluded": false
+        },
+        {
           "code": "TWSE:2382",
           "name": "廣達",
           "return_pct": -1.9,
@@ -564,52 +610,6 @@
           "code": "TWSE:6669",
           "name": "緯穎",
           "return_pct": -4.24,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "散熱",
-      "n": 6,
-      "n_traded": 6,
-      "n_excluded": 0,
-      "return_pct": 0.28,
-      "rankable": true,
-      "members": [
-        {
-          "code": "TWSE:3338",
-          "name": "泰碩",
-          "return_pct": 9.91,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2421",
-          "name": "建準",
-          "return_pct": 0.78,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:8996",
-          "name": "高力",
-          "return_pct": 0.0,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:3653",
-          "name": "健策",
-          "return_pct": -1.97,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:3017",
-          "name": "奇鋐",
-          "return_pct": -2.25,
-          "excluded": false
-        },
-        {
-          "code": "TPEX:3324",
-          "name": "雙鴻",
-          "return_pct": -4.79,
           "excluded": false
         }
       ]
@@ -959,76 +959,6 @@
       ]
     },
     {
-      "tag": "老AI",
-      "n": 10,
-      "n_traded": 10,
-      "n_excluded": 0,
-      "return_pct": -0.52,
-      "rankable": true,
-      "members": [
-        {
-          "code": "TWSE:2308",
-          "name": "台達電",
-          "return_pct": 2.29,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2301",
-          "name": "光寶科",
-          "return_pct": 1.55,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:3231",
-          "name": "緯創",
-          "return_pct": 0.67,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2357",
-          "name": "華碩",
-          "return_pct": 0.12,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2317",
-          "name": "鴻海",
-          "return_pct": -0.44,
-          "excluded": false
-        },
-        {
-          "code": "TPEX:3693",
-          "name": "營邦",
-          "return_pct": -0.7,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2356",
-          "name": "英業達",
-          "return_pct": -0.97,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2376",
-          "name": "技嘉",
-          "return_pct": -1.54,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2382",
-          "name": "廣達",
-          "return_pct": -1.9,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:6669",
-          "name": "緯穎",
-          "return_pct": -4.24,
-          "excluded": false
-        }
-      ]
-    },
-    {
       "tag": "CPO",
       "n": 12,
       "n_traded": 12,
@@ -1173,6 +1103,52 @@
       ]
     },
     {
+      "tag": "記憶體漲價",
+      "n": 6,
+      "n_traded": 6,
+      "n_excluded": 0,
+      "return_pct": -0.59,
+      "rankable": true,
+      "members": [
+        {
+          "code": "TPEX:8299",
+          "name": "群聯",
+          "return_pct": 2.22,
+          "excluded": false
+        },
+        {
+          "code": "TPEX:5289",
+          "name": "宜鼎",
+          "return_pct": 0.89,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:6770",
+          "name": "力積電",
+          "return_pct": -0.31,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2337",
+          "name": "旺宏",
+          "return_pct": -1.31,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2408",
+          "name": "南亞科",
+          "return_pct": -1.58,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2344",
+          "name": "華邦電",
+          "return_pct": -3.45,
+          "excluded": false
+        }
+      ]
+    },
+    {
       "tag": "液冷",
       "n": 9,
       "n_traded": 9,
@@ -1260,6 +1236,76 @@
           "code": "TPEX:7734",
           "name": "印能",
           "return_pct": -1.62,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "老AI",
+      "n": 10,
+      "n_traded": 10,
+      "n_excluded": 0,
+      "return_pct": -0.83,
+      "rankable": true,
+      "members": [
+        {
+          "code": "TWSE:2308",
+          "name": "台達電",
+          "return_pct": 2.29,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:3231",
+          "name": "緯創",
+          "return_pct": 0.67,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2357",
+          "name": "華碩",
+          "return_pct": 0.12,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2317",
+          "name": "鴻海",
+          "return_pct": -0.44,
+          "excluded": false
+        },
+        {
+          "code": "TPEX:3693",
+          "name": "營邦",
+          "return_pct": -0.7,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2356",
+          "name": "英業達",
+          "return_pct": -0.97,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2376",
+          "name": "技嘉",
+          "return_pct": -1.54,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2301",
+          "name": "光寶科",
+          "return_pct": -1.58,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2382",
+          "name": "廣達",
+          "return_pct": -1.9,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:6669",
+          "name": "緯穎",
+          "return_pct": -4.24,
           "excluded": false
         }
       ]
@@ -1364,52 +1410,6 @@
           "code": "TWSE:6531",
           "name": "愛普",
           "return_pct": -4.21,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "記憶體漲價",
-      "n": 6,
-      "n_traded": 6,
-      "n_excluded": 0,
-      "return_pct": -0.97,
-      "rankable": true,
-      "members": [
-        {
-          "code": "TPEX:8299",
-          "name": "群聯",
-          "return_pct": 2.22,
-          "excluded": false
-        },
-        {
-          "code": "TPEX:5289",
-          "name": "宜鼎",
-          "return_pct": 0.89,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:6770",
-          "name": "力積電",
-          "return_pct": -0.31,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2337",
-          "name": "旺宏",
-          "return_pct": -1.31,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2344",
-          "name": "華邦電",
-          "return_pct": -3.45,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2408",
-          "name": "南亞科",
-          "return_pct": -3.88,
           "excluded": false
         }
       ]
@@ -2145,38 +2145,6 @@
       ]
     },
     {
-      "tag": "變壓器/配電盤",
-      "n": 1,
-      "n_traded": 1,
-      "n_excluded": 0,
-      "return_pct": 1.97,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:1503",
-          "name": "士電",
-          "return_pct": 1.97,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "馬達/電梯",
-      "n": 1,
-      "n_traded": 1,
-      "n_excluded": 0,
-      "return_pct": 1.97,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:1503",
-          "name": "士電",
-          "return_pct": 1.97,
-          "excluded": false
-        }
-      ]
-    },
-    {
       "tag": "BMC伺服器管理晶片",
       "n": 1,
       "n_traded": 1,
@@ -2210,28 +2178,6 @@
           "code": "TWSE:6412",
           "name": "群電",
           "return_pct": 1.61,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "伺服器電源",
-      "n": 2,
-      "n_traded": 2,
-      "n_excluded": 0,
-      "return_pct": 1.92,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2308",
-          "name": "台達電",
-          "return_pct": 2.29,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2301",
-          "name": "光寶科",
-          "return_pct": 1.55,
           "excluded": false
         }
       ]
@@ -2350,22 +2296,6 @@
           "code": "TWSE:6412",
           "name": "群電",
           "return_pct": 1.61,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "LED",
-      "n": 1,
-      "n_traded": 1,
-      "n_excluded": 0,
-      "return_pct": 1.55,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2301",
-          "name": "光寶科",
-          "return_pct": 1.55,
           "excluded": false
         }
       ]
@@ -2955,72 +2885,6 @@
       ]
     },
     {
-      "tag": "航運",
-      "n": 2,
-      "n_traded": 2,
-      "n_excluded": 0,
-      "return_pct": 0.44,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2603",
-          "name": "長榮",
-          "return_pct": 0.56,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2609",
-          "name": "陽明",
-          "return_pct": 0.32,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "貨櫃航運",
-      "n": 2,
-      "n_traded": 2,
-      "n_excluded": 0,
-      "return_pct": 0.44,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2603",
-          "name": "長榮",
-          "return_pct": 0.56,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2609",
-          "name": "陽明",
-          "return_pct": 0.32,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "景氣循環",
-      "n": 2,
-      "n_traded": 2,
-      "n_excluded": 0,
-      "return_pct": 0.44,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2603",
-          "name": "長榮",
-          "return_pct": 0.56,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2609",
-          "name": "陽明",
-          "return_pct": 0.32,
-          "excluded": false
-        }
-      ]
-    },
-    {
       "tag": "濕製程設備",
       "n": 2,
       "n_traded": 2,
@@ -3054,6 +2918,28 @@
           "code": "TWSE:3583",
           "name": "辛耘",
           "return_pct": 0.42,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "伺服器電源",
+      "n": 2,
+      "n_traded": 2,
+      "n_excluded": 0,
+      "return_pct": 0.36,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2308",
+          "name": "台達電",
+          "return_pct": 2.29,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2301",
+          "name": "光寶科",
+          "return_pct": -1.58,
           "excluded": false
         }
       ]
@@ -3851,6 +3737,72 @@
       ]
     },
     {
+      "tag": "航運",
+      "n": 2,
+      "n_traded": 2,
+      "n_excluded": 0,
+      "return_pct": -0.63,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2609",
+          "name": "陽明",
+          "return_pct": 0.32,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2603",
+          "name": "長榮",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "貨櫃航運",
+      "n": 2,
+      "n_traded": 2,
+      "n_excluded": 0,
+      "return_pct": -0.63,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2609",
+          "name": "陽明",
+          "return_pct": 0.32,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2603",
+          "name": "長榮",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "景氣循環",
+      "n": 2,
+      "n_traded": 2,
+      "n_excluded": 0,
+      "return_pct": -0.63,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2609",
+          "name": "陽明",
+          "return_pct": 0.32,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2603",
+          "name": "長榮",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
       "tag": "玻璃基板研發",
       "n": 1,
       "n_traded": 1,
@@ -4579,6 +4531,54 @@
       ]
     },
     {
+      "tag": "變壓器/配電盤",
+      "n": 1,
+      "n_traded": 1,
+      "n_excluded": 0,
+      "return_pct": -1.58,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:1503",
+          "name": "士電",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "馬達/電梯",
+      "n": 1,
+      "n_traded": 1,
+      "n_excluded": 0,
+      "return_pct": -1.58,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:1503",
+          "name": "士電",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "LED",
+      "n": 1,
+      "n_traded": 1,
+      "n_excluded": 0,
+      "return_pct": -1.58,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2301",
+          "name": "光寶科",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
       "tag": "晶片電阻",
       "n": 1,
       "n_traded": 1,
@@ -4589,6 +4589,38 @@
         {
           "code": "TWSE:2492",
           "name": "華新科",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "DRAM(DDR5)",
+      "n": 1,
+      "n_traded": 1,
+      "n_excluded": 0,
+      "return_pct": -1.58,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2408",
+          "name": "南亞科",
+          "return_pct": -1.58,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "tag": "HBM布局",
+      "n": 1,
+      "n_traded": 1,
+      "n_excluded": 0,
+      "return_pct": -1.58,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2408",
+          "name": "南亞科",
           "return_pct": -1.58,
           "excluded": false
         }
@@ -4863,6 +4895,28 @@
       ]
     },
     {
+      "tag": "DRAM",
+      "n": 2,
+      "n_traded": 2,
+      "n_excluded": 0,
+      "return_pct": -2.51,
+      "rankable": false,
+      "members": [
+        {
+          "code": "TWSE:2408",
+          "name": "南亞科",
+          "return_pct": -1.58,
+          "excluded": false
+        },
+        {
+          "code": "TWSE:2344",
+          "name": "華邦電",
+          "return_pct": -3.45,
+          "excluded": false
+        }
+      ]
+    },
+    {
       "tag": "銅箔基板(PCIe Gen6/7)",
       "n": 1,
       "n_traded": 1,
@@ -4992,60 +5046,6 @@
           "code": "TPEX:3324",
           "name": "雙鴻",
           "return_pct": -4.79,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "DRAM",
-      "n": 2,
-      "n_traded": 2,
-      "n_excluded": 0,
-      "return_pct": -3.66,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2344",
-          "name": "華邦電",
-          "return_pct": -3.45,
-          "excluded": false
-        },
-        {
-          "code": "TWSE:2408",
-          "name": "南亞科",
-          "return_pct": -3.88,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "DRAM(DDR5)",
-      "n": 1,
-      "n_traded": 1,
-      "n_excluded": 0,
-      "return_pct": -3.88,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2408",
-          "name": "南亞科",
-          "return_pct": -3.88,
-          "excluded": false
-        }
-      ]
-    },
-    {
-      "tag": "HBM布局",
-      "n": 1,
-      "n_traded": 1,
-      "n_excluded": 0,
-      "return_pct": -3.88,
-      "rankable": false,
-      "members": [
-        {
-          "code": "TWSE:2408",
-          "name": "南亞科",
-          "return_pct": -3.88,
           "excluded": false
         }
       ]

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T19:53:18+08:00",
-  "data_through": "2026-12-31",
-  "conference_stale": false,
+  "generated_at": "2027-01-01T19:00:27+08:00",
+  "data_through": "2027-01-01",
+  "conference_stale": true,
   "conference_source_date": "2026-12-31",
   "dividend_stale": false,
-  "dividend_source_date": "2026-12-31",
+  "dividend_source_date": "2027-01-01",
   "macro_count": 1,
   "conference_count": 2,
   "dividend_count": 1,
@@ -12,7 +12,7 @@
     "央行理監事會 config 已過期(最後 2026-12-17),請更新 cbc_dates.json 隔年日程",
     "台灣 CPI config 已過期(最後 2026-12-07),請更新 tw_macro_dates.json",
     "台灣出口 config 已過期(最後 2026-12-08),請更新 tw_macro_dates.json",
-    "假日表 tw_holidays.json 未涵蓋 2026~2027,月營收順延可能失準,請更新"
+    "假日表 tw_holidays.json 未涵蓋 2027~2027,月營收順延可能失準,請更新"
   ],
   "events": [
     {
@@ -24,7 +24,7 @@
       "importance": "息",
       "level": "medium",
       "source": "TWSE/TPEx 除權除息預告表",
-      "fetched_at": "2026-12-31T19:53:18+08:00"
+      "fetched_at": "2027-01-01T19:00:27+08:00"
     },
     {
       "date": "2027-01-11",
@@ -34,7 +34,7 @@
       "importance": "當月營收動能揭曉",
       "level": "medium_high",
       "source": "證交法/公司法 每月 10 日前",
-      "fetched_at": "2026-12-31T19:53:18+08:00"
+      "fetched_at": "2027-01-01T19:00:27+08:00"
     },
     {
       "date": "2027-01-13",
