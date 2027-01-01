@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:01:23+08:00",
+  "generated_at": "2027-01-01T08:30:22+08:00",
   "sources": [
     "中央社財經",
     "經濟日報",
@@ -8,8 +8,219 @@
   "sources_failed": [],
   "keyword_alert": null,
   "retained_days": 3,
-  "count": 42,
+  "count": 50,
   "items": [
+    {
+      "title": "白宮：對加拿大汽車及零組件關稅將提高至35%",
+      "source": "中央社財經",
+      "published_at": "2027-01-01T06:38:51+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202701010019.aspx",
+      "matched_keywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "微軟示警AI恐失控 網攻擴大",
+      "source": "經濟日報",
+      "published_at": "2027-01-01T03:39:10+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/5612/9974083",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 大廠成為駭客新獵物 Anthropic 躲過駭客攻擊",
+      "source": "經濟日報",
+      "published_at": "2027-01-01T01:46:02+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/11162/9974029",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "台股封關日外資大舉調節金融股 由買轉賣台積電3617張",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T20:49:10+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710708",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "AI駭客來勢洶洶！資安股逆勢吸金 2027年兩大商機受矚目",
+      "source": "經濟日報",
+      "published_at": "2026-12-31T20:15:44+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/5612/9973848",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "特斯拉、OpenAI 都要蓋晶圓廠 台積電的角色與定位怎麼演變？",
+      "source": "經濟日報",
+      "published_at": "2026-12-31T19:49:20+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/5612/9973815",
+      "matched_keywords": [
+        "台積電",
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 資安議題當紅 台灣精密鋼廠也說要做量子點雷射 有什麼實力與機會？",
+      "source": "經濟日報",
+      "published_at": "2026-12-31T19:38:20+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://money.udn.com/money/story/5612/9973745",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "〈2026封關〉南亞受惠AI電子材料需求強勁 年漲2倍為傳產表現最佳",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T19:31:47+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710629",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "〈2026封關〉AI滑軌雙雄獲利大增 川湖年漲65.3%一度登股后",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T19:10:04+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710401",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "00918換股13進13出！聯電、群聯入列 半導體與廠務工程股成布局重心",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T18:54:45+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710579",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "〈2026封關〉AI ASIC需求爆發 創意飆逾220%登股后 聯發科大漲逾1.6倍",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T18:50:02+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710492",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "〈2026封關〉網通廠AI、低軌、資安三大引擎齊發 智邦漲停封關年漲58.2% 啟碁飆190.9%",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T18:10:04+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710399",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "〈2026封關〉AI需求帶旺被動元件族群 禾伸堂漲逾2倍 國巨、華新科同步走揚",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T17:55:19+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710423",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "〈2026封關〉AI伺服器撐腰PC產業 華碩年漲46.2% 微星、宏碁年線雙雙翻紅",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T17:40:03+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710388",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "〈2026封關〉成熟製程掀漲價潮 聯電年漲68.5% 贏過台積電",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T16:50:04+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710385",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "〈2026封關〉台積電獲利創高 股價先攻後守年漲38.7% 市值增約15.6兆元",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T16:30:03+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710382",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "美晶片法生效擋AI伺服器出口？龔明鑫親曝對台廠影響有限「關鍵」原因",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T16:17:14+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710329",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "迎接2027年 電信三雄導入AI備戰全台跨年活動",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T13:46:58+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710177",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "〈焦點股〉川普拍板精煉銅關稅推升銅價大漲 線纜族群急拉走揚",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T12:03:39+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710100",
+      "matched_keywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "AI搶人大戰續燒！勞部調查職缺飆30萬個年增3.5萬 招募期拉長至3.2月",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T11:28:37+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6710066",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI助攻企金！一銀創公股之先 攜手穆迪導入生成式AI徵信",
+      "source": "鉅亨網",
+      "published_at": "2026-12-31T10:14:49+08:00",
+      "fetched_at": "2027-01-01T08:30:22+08:00",
+      "url": "https://news.cnyes.com/news/id/6709996",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
     {
       "title": "誠雲科技搶攻 AI 資安商機 自主研發加密平台上市",
       "source": "經濟日報",
@@ -298,137 +509,6 @@
       "published_at": "2026-12-29T09:30:51+08:00",
       "fetched_at": "2026-12-29T10:51:01+08:00",
       "url": "https://money.udn.com/money/story/5612/9967701",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "古巴遭空襲加劇地緣政治不確定性　美股多小幅收低",
-      "source": "中央社財經",
-      "published_at": "2026-12-29T06:14:50+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612290013.aspx",
-      "matched_keywords": [
-        "地緣政治"
-      ]
-    },
-    {
-      "title": "美元走強壓過地緣政治風險　國際油價下滑",
-      "source": "中央社財經",
-      "published_at": "2026-12-29T05:40:47+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://www.cna.com.tw/news/afe/202612290012.aspx",
-      "matched_keywords": [
-        "地緣政治"
-      ]
-    },
-    {
-      "title": "〈台股盤前要聞〉景氣燈號連12紅惟明年需觀察三大變數、00929換血聚焦半導體",
-      "source": "鉅亨網",
-      "published_at": "2026-12-29T05:10:03+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6707040",
-      "matched_keywords": [
-        "半導體"
-      ]
-    },
-    {
-      "title": "台達電砸131億加碼泰國 啟動 AI 產能關鍵布局",
-      "source": "經濟日報",
-      "published_at": "2026-12-29T03:05:03+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://money.udn.com/money/story/5612/9967274",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光",
-      "source": "鉅亨網",
-      "published_at": "2026-12-29T00:00:03+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6707111",
-      "matched_keywords": [
-        "台積電"
-      ]
-    },
-    {
-      "title": "〈眾達-KY法說〉搭上AI網通商機 馬來西亞廠力拚2027年放量出貨",
-      "source": "鉅亨網",
-      "published_at": "2026-12-28T20:35:19+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6706958",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "〈華新科法說〉明年看好三大成長動能 AI相關營收比重上看3成",
-      "source": "鉅亨網",
-      "published_at": "2026-12-28T19:06:07+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6706849",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "觀光署提醒：Taiwan PASS雙省方案年底前需完成開通 累計已超過10萬張",
-      "source": "鉅亨網",
-      "published_at": "2026-12-28T18:40:03+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6706770",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "安聯投信看2027年：AI行情延續但選股更關鍵 債券著重信用品質",
-      "source": "鉅亨網",
-      "published_at": "2026-12-28T18:37:16+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6706771",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "〈ETF成分股調整〉00929換股聚焦半導體！台積電、群聯入列 鴻海、廣達遭剔除",
-      "source": "鉅亨網",
-      "published_at": "2026-12-28T18:13:05+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6706734",
-      "matched_keywords": [
-        "台積電",
-        "半導體"
-      ]
-    },
-    {
-      "title": "搶1.7兆大餅！矽光子國家隊20廠成軍 上詮打入台積電CPO拚市占50%",
-      "source": "鉅亨網",
-      "published_at": "2026-12-28T18:02:56+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6706722",
-      "matched_keywords": [
-        "台積電"
-      ]
-    },
-    {
-      "title": "〈焦點股〉輝達首款採用CPO技術產品已出貨 聯亞、光聖逆勢上揚",
-      "source": "鉅亨網",
-      "published_at": "2026-12-28T13:33:02+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6706434",
-      "matched_keywords": [
-        "輝達"
-      ]
-    },
-    {
-      "title": "〈焦點股〉和碩AI、車用業務效益浮現 大漲逾半根停板拚站回90元關卡",
-      "source": "鉅亨網",
-      "published_at": "2026-12-28T11:11:22+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6706298",
       "matched_keywords": [
         "AI"
       ]
