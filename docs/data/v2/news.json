@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:30:22+08:00",
+  "generated_at": "2027-01-02T08:30:17+08:00",
   "sources": [
     "中央社財經",
     "經濟日報",
@@ -8,8 +8,118 @@
   "sources_failed": [],
   "keyword_alert": null,
   "retained_days": 3,
-  "count": 50,
+  "count": 55,
   "items": [
+    {
+      "title": "不畏 AI 前景雜音 PCB 大廠照樣火力全開拚擴廠",
+      "source": "經濟日報",
+      "published_at": "2027-01-02T03:15:07+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://money.udn.com/money/story/5612/9975476",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "美放行第二起太空資料中心計畫 輝達投資的Starcloud布局跨大步",
+      "source": "經濟日報",
+      "published_at": "2027-01-02T03:09:04+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://money.udn.com/money/story/5612/9975492",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "美嚴管 AI 出口 專家評估衝擊漸浮現…台鏈、東南亞資料中心遇逆風",
+      "source": "經濟日報",
+      "published_at": "2027-01-02T03:07:32+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://money.udn.com/money/story/5612/9975482",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "企業生日快樂／宏致數據電力產品 強攻 AI 伺服器",
+      "source": "經濟日報",
+      "published_at": "2027-01-01T23:55:28+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://money.udn.com/money/story/5612/9975485",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電",
+      "source": "鉅亨網",
+      "published_at": "2027-01-01T16:50:14+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://news.cnyes.com/news/id/6711153",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "金融時報：2027不至爆AI失業潮　估值修正方為隱憂",
+      "source": "中央社財經",
+      "published_at": "2027-01-01T15:34:38+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://www.cna.com.tw/news/aopl/202701010148.aspx",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "輝達股價創4年最差表現　華爾街仍看好2027翻身",
+      "source": "中央社財經",
+      "published_at": "2027-01-01T14:48:18+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202701010139.aspx",
+      "matched_keywords": [
+        "輝達"
+      ]
+    },
+    {
+      "title": "台積電傳調漲先進製程價格　手機晶片廠壓力恐加劇",
+      "source": "中央社財經",
+      "published_at": "2027-01-01T12:51:24+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202701010115.aspx",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
+      "source": "中央社財經",
+      "published_at": "2027-01-01T10:32:27+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
+      "matched_keywords": [
+        "台積電"
+      ]
+    },
+    {
+      "title": "台中精機攜手台廠攻半導體關鍵轉子　新興客戶占比近6成",
+      "source": "中央社財經",
+      "published_at": "2027-01-01T10:09:16+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202701010057.aspx",
+      "matched_keywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "美股2026漲幅不如歐股　AI熱潮與地緣風險成市場焦點",
+      "source": "中央社財經",
+      "published_at": "2027-01-01T08:13:05+08:00",
+      "fetched_at": "2027-01-02T08:30:17+08:00",
+      "url": "https://www.cna.com.tw/news/afe/202701010024.aspx",
+      "matched_keywords": [
+        "AI"
+      ]
+    },
     {
       "title": "白宮：對加拿大汽車及零組件關稅將提高至35%",
       "source": "中央社財經",
@@ -451,66 +561,6 @@
       "matched_keywords": [
         "AI",
         "地緣政治"
-      ]
-    },
-    {
-      "title": "不是AI就借不到錢 生育貸款公司Future Family聲請破產 員工100人砍到15人",
-      "source": "鉅亨網",
-      "published_at": "2026-12-30T06:30:04+08:00",
-      "fetched_at": "2026-12-31T09:01:23+08:00",
-      "url": "https://news.cnyes.com/news/id/6708532",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "華立高階半導體材料能見度拉長 深化客戶布局",
-      "source": "經濟日報",
-      "published_at": "2026-12-29T10:45:36+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://money.udn.com/money/story/5612/9967898",
-      "matched_keywords": [
-        "半導體"
-      ]
-    },
-    {
-      "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
-      "source": "經濟日報",
-      "published_at": "2026-12-29T10:36:30+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://money.udn.com/money/story/5612/9967878",
-      "matched_keywords": [
-        "台積電"
-      ]
-    },
-    {
-      "title": "美晶片出口管制法案將生效　經長：AI趨勢不變、訂單持續",
-      "source": "經濟日報",
-      "published_at": "2026-12-29T10:01:33+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://money.udn.com/money/story/5612/9967773",
-      "matched_keywords": [
-        "AI"
-      ]
-    },
-    {
-      "title": "東捷資訊攜手奧登經銷二大資安產品 搶進半導體科技鏈",
-      "source": "鉅亨網",
-      "published_at": "2026-12-29T09:55:52+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://news.cnyes.com/news/id/6707445",
-      "matched_keywords": [
-        "半導體"
-      ]
-    },
-    {
-      "title": "中保科旗下立保科技攜手統一超商 共同導入 AI 智慧門市系統",
-      "source": "經濟日報",
-      "published_at": "2026-12-29T09:30:51+08:00",
-      "fetched_at": "2026-12-29T10:51:01+08:00",
-      "url": "https://money.udn.com/money/story/5612/9967701",
-      "matched_keywords": [
-        "AI"
       ]
     }
   ]

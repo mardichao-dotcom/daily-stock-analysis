@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:30:03+08:00",
+  "generated_at": "2027-01-02T08:30:03+08:00",
   "sources_ok": 7,
   "sources_failed": 0,
   "errors": [],
@@ -42,10 +42,10 @@
     },
     "dxy": {
       "label": "美元指數",
-      "value": 107.45,
+      "value": 107.44,
       "source": "yfinance DX-Y.NYB",
-      "change": 0.45,
-      "change_pct": 0.42
+      "change": 0.44,
+      "change_pct": 0.41
     },
     "margin": {
       "label": "融資餘額",
